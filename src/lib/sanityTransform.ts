@@ -206,7 +206,7 @@ const QUERY = /* groq */ `{
     playoffSeed,
     finalFinish
   },
-  "games": *[_type == "game"]{
+  "games": *[_type == "game"] | order(week asc, gameDate asc){
     "id": _id,
     "seasonId": season->slug.current,
     week,
