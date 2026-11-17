@@ -164,6 +164,11 @@ export interface GameDetail {
     receiving: StatLine[];
     defense: StatLine[];
   };
+  /** Every player stat line from the game, split by side — feeds the full box score. */
+  boxScore: {
+    home: PlayerStats[];
+    away: PlayerStats[];
+  };
 }
 
 /** Team-level totals for one game, summed live from that team's Player Stats rows — there is no Team Stats table. */
@@ -241,6 +246,7 @@ export async function getGameDetail(env: Env, gameId: string, opts?: DataOptions
         (r) => `${r.tackles ?? 0} tkl, ${r.sacks ?? 0} sk, ${r.interceptions ?? 0} INT`
       ),
     },
+    boxScore: { home: homeRows, away: awayRows },
   };
 }
 

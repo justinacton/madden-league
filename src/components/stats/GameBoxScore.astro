@@ -1,0 +1,190 @@
+---
+import type { PlayerStats, TeamSummary } from '../../lib/types';
+
+/**
+ * Full per-player box score for one game: one section per stat category,
+ * away and home tables side by side. A player appears in a category only if
+ * they recorded something in it; categories nobody touched are skipped.
+ */
+interface Props {
+  awayTeam: TeamSummary;
+  homeTeam: TeamSummary;
+  away: PlayerStats[];
+  home: PlayerStats[];
+}
+
+const { awayTeam, homeTeam, away, home } = Astro.props;
+
+type Row = PlayerStats;
+type Column = {
+  label: string;
+  title: string;
+  value: (r: Row) => number | string;
+  /** How the team-total row combines this column; omitted = blank in totals. */
+  total?: (rows: Row[]) => number | string;
+};
+
+const n = (v: number | undefined) => v ?? 0;
+const sum = (pick: (r: Row) => number | undefined) => (rows: Row[]) => rows.reduce((acc, r) => acc + n(pick(r)), 0);
+const max = (pick: (r: Row) => number | undefined) => (rows: Row[]) => Math.max(0, ...rows.map((r) => n(pick(r))));
+const avg = (num: number, den: number) => (den > 0 ? (num / den).toFixed(1) : '-');
+const stat = (label: string, title: string, pick: (r: Row) => number | undefined, combine = sum): Column => ({
+  label,
+  title,
+  value: (r) => n(pick(r)),
+  total: combine(pick),
+});
+
+const categories: { name: string; fields: (keyof Row)[]; sortBy: (r: Row) => number; columns: Column[] }[] = [
+  {
+    name: 'Passing',
+    fields: ['passCompletions', 'passAttempts', 'passingYards', 'passingTouchdowns', 'interceptionsThrown'],
+    sortBy: (r) => n(r.passingYards),
+    columns: [
+      {
+        label: 'C/ATT',
+        title: 'Completions / Attempts',
+        value: (r) => `${n(r.passCompletions)}/${n(r.passAttempts)}`,
+        total: (rows) => `${sum((r) => r.passCompletions)(rows)}/${sum((r) => r.passAttempts)(rows)}`,
+      },
+      stat('YDS', 'Passing Yards', (r) => r.passingYards),
+      {
+        label: 'AVG',
+        title: 'Yards per Attempt',
+        value: (r) => avg(n(r.passingYards), n(r.passAttempts)),
+        total: (rows) => avg(sum((r) => r.passingYards)(rows), sum((r) => r.passAttempts)(rows)),
+      },
+      stat('TD', 'Passing Touchdowns', (r) => r.passingTouchdowns),
+      stat('INT', 'Interceptions Thrown', (r) => r.interceptionsThrown),
+    ],
+  },
+  {
+    name: 'Rushing',
+    fields: ['rushAttempts', 'rushingYards', 'rushingTouchdowns', 'longRush'],
+    sortBy: (r) => n(r.rushingYards),
+    columns: [
+      stat('CAR', 'Rush Attempts', (r) => r.rushAttempts),
+      stat('YDS', 'Rushing Yards', (r) => r.rushingYards),
+      {
+        label: 'AVG',
+        title: 'Yards per Carry',
+        value: (r) => avg(n(r.rushingYards), n(r.rushAttempts)),
+        total: (rows) => avg(sum((r) => r.rushingYards)(rows), sum((r) => r.rushAttempts)(rows)),
+      },
+      stat('TD', 'Rushing Touchdowns', (r) => r.rushingTouchdowns),
+      stat('LNG', 'Long Rush', (r) => r.longRush, max),
+    ],
+  },
+  {
+    name: 'Receiving',
+    fields: ['receptions', 'receivingYards', 'receivingTouchdowns', 'longReception'],
+    sortBy: (r) => n(r.receivingYards),
+    columns: [
+      stat('REC', 'Receptions', (r) => r.receptions),
+      stat('YDS', 'Receiving Yards', (r) => r.receivingYards),
+      {
+        label: 'AVG',
+        title: 'Yards per Reception',
+        value: (r) => avg(n(r.receivingYards), n(r.receptions)),
+        total: (rows) => avg(sum((r) => r.receivingYards)(rows), sum((r) => r.receptions)(rows)),
+      },
+      stat('TD', 'Receiving Touchdowns', (r) => r.receivingTouchdowns),
+      stat('LNG', 'Long Reception', (r) => r.longReception, max),
+    ],
+  },
+  {
+    name: 'Defense',
+    fields: ['tackles', 'sacks', 'interceptions', 'forcedFumbles', 'fumbleRecoveries', 'defensiveTouchdowns'],
+    sortBy: (r) => n(r.tackles) + n(r.sacks) * 2 + n(r.interceptions) * 3,
+    columns: [
+      stat('TKL', 'Tackles', (r) => r.tackles),
+      stat('SACK', 'Sacks', (r) => r.sacks),
+      stat('INT', 'Interceptions', (r) => r.interceptions),
+      stat('FF', 'Forced Fumbles', (r) => r.forcedFumbles),
+      stat('FR', 'Fumble Recoveries', (r) => r.fumbleRecoveries),
+      stat('TD', 'Defensive Touchdowns', (r) => r.defensiveTouchdowns),
+    ],
+  },
+  {
+    name: 'Fumbles',
+    fields: ['fumbles', 'fumblesLost'],
+    sortBy: (r) => n(r.fumbles),
+    columns: [
+      stat('FUM', 'Fumbles', (r) => r.fumbles),
+      stat('LOST', 'Fumbles Lost', (r) => r.fumblesLost),
+    ],
+  },
+];
+
+const sides = [
+  { team: awayTeam, rows: away, side: 'Away' },
+  { team: homeTeam, rows: home, side: 'Home' },
+];
+
+const sections = categories
+  .map((cat) => {
+    const inCategory = (r: Row) => cat.fields.some((f) => n(r[f] as number | undefined) !== 0);
+    return {
+      ...cat,
+      tables: sides.map((s) => ({ ...s, rows: s.rows.filter(inCategory).sort((a, b) => cat.sortBy(b) - cat.sortBy(a)) })),
+    };
+  })
+  .filter((cat) => cat.tables.some((t) => t.rows.length > 0));
+---
+{sections.length > 0 && (
+  <div class="page-section box-score" style="padding-top:0;">
+    <h2>Box Score</h2>
+    {sections.map((cat) => (
+      <section class="box-score-category">
+        <h3>{cat.name}</h3>
+        <div class="grid grid-2">
+          {cat.tables.map((t) => (
+            <div class="table-scroll">
+              <table class="data-table box-score-table">
+                <caption>
+                  <img class="team-logo" src={t.team.logoUrl} alt="" width="20" height="20" />
+                  {t.team.name} <span class="text-muted text-small">({t.side})</span>
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Player</th>
+                    {cat.columns.map((c) => <th scope="col" class="numeric"><abbr title={c.title}>{c.label}</abbr></th>)}
+                  </tr>
+                </thead>
+                <tbody>
+                  {t.rows.length === 0 ? (
+                    <tr><td colspan={cat.columns.length + 1} class="text-muted">No {cat.name.toLowerCase()} stats.</td></tr>
+                  ) : (
+                    <>
+                      {t.rows.map((r) => (
+                        <tr>
+                          <td>{r.playerName} <span class="text-muted text-small">{r.position}</span></td>
+                          {cat.columns.map((c) => <td class="numeric">{c.value(r)}</td>)}
+                        </tr>
+                      ))}
+                      {t.rows.length > 1 && (
+                        <tr class="box-score-total">
+                          <td>Team</td>
+                          {cat.columns.map((c) => <td class="numeric">{c.total ? c.total(t.rows) : ''}</td>)}
+                        </tr>
+                      )}
+                    </>
+                  )}
+                </tbody>
+              </table>
+            </div>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+)}
+
+<style>
+  .box-score-category + .box-score-category { margin-top: var(--space-6); }
+  .box-score-table { min-width: 0; }
+  .box-score-table caption { display: flex; align-items: center; gap: var(--space-2); padding-bottom: var(--space-3); }
+  .box-score-table caption .team-logo { width: 20px; height: 20px; }
+  .box-score-table abbr { text-decoration: none; cursor: help; }
+  .box-score-total td { font-weight: 700; background: var(--color-panel-alt); }
+</style>

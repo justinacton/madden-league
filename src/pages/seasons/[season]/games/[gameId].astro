@@ -1,6 +1,7 @@
 ---
 import Layout from '../../../../layouts/Layout.astro';
 import NotFound from '../../../../components/NotFound.astro';
+import GameBoxScore from '../../../../components/stats/GameBoxScore.astro';
 import { formatFullDate } from '../../../../lib/formatting';
 import { getGameDetail, getSeason, LeagueDataUnavailableError } from '../../../../lib/api';
 import { getRuntimeEnv } from '../../../../lib/envAstro';
@@ -114,6 +115,13 @@ const isFinal = detail?.game.status === 'Final';
               ))}
             </div>
           </div>
+
+          <GameBoxScore
+            awayTeam={detail.game.awayTeam}
+            homeTeam={detail.game.homeTeam}
+            away={detail.boxScore.away}
+            home={detail.boxScore.home}
+          />
         </>
       )}
     </div>
