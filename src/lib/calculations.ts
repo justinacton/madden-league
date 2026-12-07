@@ -96,6 +96,27 @@ export function toGameSummary(
 // playoff records, but not the regular-season leaderboards.
 // ---------------------------------------------------------------------------
 
+/**
+ * Drops season entries marked inactive (a team that left mid-season), every
+ * game involving one, and every stat line from those games or entries. The
+ * records stay in the CMS as an archive; they just stop counting anywhere
+ * standings, schedules, or leaderboards are computed.
+ */
+export function excludeInactiveEntries<
+  T extends { seasonEntries: SeasonEntry[]; games: Game[]; playerStats: PlayerStats[] },
+>(data: T): T {
+  const inactive = new Set(data.seasonEntries.filter((e) => !e.activeEntry).map((e) => e.id));
+  if (inactive.size === 0) return data;
+  const games = data.games.filter((g) => !inactive.has(g.homeSeasonEntryId) && !inactive.has(g.awaySeasonEntryId));
+  const gameIds = new Set(games.map((g) => g.id));
+  return {
+    ...data,
+    seasonEntries: data.seasonEntries.filter((e) => !inactive.has(e.id)),
+    games,
+    playerStats: data.playerStats.filter((r) => gameIds.has(r.gameId) && !inactive.has(r.seasonEntryId)),
+  };
+}
+
 export function filterFinalRegularSeasonGames(games: Game[]): Game[] {
   return games.filter((game) => game.status === 'Final' && game.gameType === 'Regular Season');
 }

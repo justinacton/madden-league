@@ -1,0 +1,5444 @@
+{
+  "games": [
+    {
+      "_createdAt": "2026-09-01T04:25:42Z",
+      "_id": "game-season-1-wk1-atl-at-dal",
+      "_rev": "a5wixV2s13xg1G7D8s2QWz",
+      "_system": {
+        "base": {
+          "id": "game-season-1-wk1-atl-at-dal",
+          "rev": "a5wixV2s13xg1G7D8s2PbP"
+        }
+      },
+      "_type": "game",
+      "_updatedAt": "2026-09-09T21:59:14Z",
+      "awayEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "awayScore": 28,
+      "featuredGame": false,
+      "gameDate": "2026-09-07T05:16:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "homeScore": 24,
+      "overtime": false,
+      "recap": "The PUNT era officially kicked off with a good one, as Greg’s Falcons escaped with a 28–24 win over Colin’s Cowboys in a tightly contested Week 1 matchup.\n\nDallas actually held the edge in total offense, 279–271, and controlled the ground game with 89 rushing yards compared to Atlanta’s 34. But the difference was Michael Penix Jr., who was nearly flawless through the air. Penix completed 17 of 21 passes for 237 yards, four touchdowns and zero interceptions, spreading those scores among four different receivers.\n\nZachariah Branch provided the biggest spark, turning just two catches into 83 yards and a touchdown, including a 71-yard strike. Drake London added six catches for 76 yards and a score, while Kyle Pitts and Bijan Robinson also found the end zone.\n\nDallas countered with a much more balanced attack. Dak Prescott threw for 190 yards and a touchdown while also leading the Cowboys with 47 rushing yards and another score. Javonte Williams added 42 yards and a touchdown on the ground, while George Pickens led the receiving corps with five catches for 70 yards and a score.\n\nIn a four-point game, the biggest difference may have been the only turnover of the night. Atlanta played turnover-free football while Xavier Watts picked off Prescott for the game's lone takeaway. The Falcons also recorded the only sack.\n\n**Player of the Game:** Michael Penix Jr. — 17/21, 237 yards, 4 TD, 0 INT.\n",
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Final",
+      "week": 1
+    },
+    {
+      "_createdAt": "2026-09-01T04:25:42Z",
+      "_id": "game-season-1-wk1-hou-at-ne",
+      "_rev": "a5wixV2s13xg1G7D8tZjqP",
+      "_system": {
+        "base": {
+          "id": "game-season-1-wk1-hou-at-ne",
+          "rev": "ZOI3HnG1rMz8MHonbMH4UT"
+        }
+      },
+      "_type": "game",
+      "_updatedAt": "2026-09-10T14:12:30Z",
+      "awayEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "awayScore": 33,
+      "featuredGame": false,
+      "gameDate": "2026-09-10T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "homeScore": 17,
+      "overtime": false,
+      "recap": "Texans Pull Away Late to Beat Patriots, 33–17\n\nHouston opened the PUNT season with a 33–17 win over New England, turning a tight game through three quarters into a comfortable victory with 20 unanswered points in the fourth. The Texans controlled the game offensively, piling up 349 yards in the Madden box score while averaging 8.1 yards per play and converting 8 of 21 third downs.\n\nC.J. Stroud led the Houston passing attack with 262 yards and three touchdowns, with Xavier Hutchinson exploding for 173 yards and two scores. David Montgomery gave the Texans balance on the ground, rushing for 83 yards and a touchdown. New England's Drake Maye threw for 179 yards and two touchdowns, but the Patriots managed only 30 rushing yards and went just 2-for-10 on third down.\n\nBoth defenses created opportunities in a turnover-heavy game, with each team forcing four turnovers. Houston's Henry To'oTo'o picked off two passes, helping the Texans keep New England off the board in the fourth quarter and put the game away.\n\nFinal: Houston 33, New England 17.",
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Final",
+      "week": 1
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk10-atl-at-den",
+      "_rev": "XKtnoXoDGnIfubcA0rxYer",
+      "_system": {
+        "base": {
+          "id": "game-season-1-wk10-atl-at-den",
+          "rev": "XKtnoXoDGnIfubcA0rsQBj"
+        }
+      },
+      "_type": "game",
+      "_updatedAt": "2026-11-16T16:09:36Z",
+      "awayEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "awayScore": 14,
+      "featuredGame": false,
+      "gameDate": "2026-11-16T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "homeScore": 42,
+      "overtime": false,
+      "recap": "## Broncos 42, Falcons 14 — Week 10 Recap\n\nDenver got back to its winning ways in dominant fashion in Week 10, steamrolling Atlanta 42–14 behind a punishing ground attack that made the passing game almost unnecessary.\n\nThe Broncos piled up **380 yards of total offense, including a staggering 289 yards on the ground**. R.J. Harvey was the star of the show, exploding for **218 rushing yards and a touchdown** as Denver ran all over the Falcons' defense. Bo Nix barely needed to throw, finishing with just 91 passing yards and a touchdown to Jaylen Waddle.\n\nAtlanta had some success running the football as well, with Bijan Robinson rushing for 142 yards and a touchdown. But while Robinson did his part, the Falcons couldn't find much success through the air. Michael Penix Jr. was held to just 99 passing yards as Atlanta finished with 248 total yards of offense.\n\nDenver's defense made sure the Falcons never found their rhythm. **The Broncos forced three turnovers**, including an interception by Ja'Quan McMillian, while also recording two sacks. Atlanta's defense managed an interception of its own, with Xavier Watts leading the team with eight tackles, but couldn't find an answer for Denver's rushing attack.\n\nThe most remarkable stat of the game? **Denver scored 42 points while throwing for just 91 yards.** The Broncos outrushed Atlanta 289–149, controlled the turnover battle 3–1, and turned what could have been a competitive matchup into a 28-point blowout.\n\nAfter a rough outing against Houston in Week 9, Denver responded with a statement victory, proving it doesn't need an explosive passing game to put up big numbers.\n\n**Player of the Game:** R.J. Harvey — 218 rushing yards, 1 TD.",
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Final",
+      "week": 10
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk10-dal-at-ne",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-11-09T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 10
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk11-atl-at-ne",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-11-16T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 11
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk11-dal-at-den",
+      "_rev": "tY2kBsnf2DRu4Y3dEywIDf",
+      "_system": {
+        "base": {
+          "id": "game-season-1-wk11-dal-at-den",
+          "rev": "iOJm0PCWUReyLw0oyImOUq"
+        }
+      },
+      "_type": "game",
+      "_updatedAt": "2026-11-17T15:08:37Z",
+      "awayEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "awayScore": 21,
+      "featuredGame": false,
+      "gameDate": "2026-11-17T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "homeScore": 28,
+      "overtime": false,
+      "recap": "## Broncos 28, Cowboys 21 — Week 11 Recap\n\nDenver got its revenge in Week 11, overcoming a strong first-half performance from Dallas to claim a 28–21 victory behind a dominant rushing attack and a second-half defensive shutdown.\n\nThe Cowboys came out firing, putting up **21 first-half points** behind Dak Prescott and a passing attack that finished with 218 yards. Ryan Flournoy was Dallas' biggest weapon, hauling in 123 receiving yards and a touchdown, while Javonte Williams added 42 rushing yards and a score.\n\nBut whatever adjustments Denver made at halftime worked. **The Cowboys were held scoreless for the entire second half**, allowing the Broncos to take control and turn the tables on a Dallas team that had beaten them 35–21 just four weeks earlier.\n\nR.J. Harvey was the driving force behind Denver's offense, exploding for **152 rushing yards and two touchdowns** as the Broncos piled up 198 yards on the ground. Bo Nix added 142 passing yards and two touchdowns, helping Denver finish with 340 total yards compared to Dallas' 271.\n\nBoth defenses made their presence felt. Quinnen Williams was a nightmare for Denver's offensive line, recording five tackles and two sacks, while Riley Moss led the Broncos' defensive effort with four tackles and an interception. Each team finished with one turnover and two sacks, but Denver's ability to shut down Dallas after halftime proved to be the difference.\n\nThe biggest statistical gap came on the ground, where **Denver outrushed Dallas 198–53**. While the Cowboys found success through the air, they couldn't establish a consistent rushing attack to keep Denver's defense honest.\n\nIn the end, the Broncos flipped the script on their Week 7 loss, riding Harvey's big performance and a second-half shutout to hand Dallas a tough seven-point defeat.\n\n**Player of the Game:** R.J. Harvey — 152 rushing yards, 2 TD.",
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Final",
+      "week": 11
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk12-ne-at-hou",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-11-23T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 12
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk13-hou-at-dal",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-11-30T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 13
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk13-ne-at-den",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-11-30T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 13
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk14-atl-at-hou",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-12-07T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 14
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk14-den-at-dal",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-12-07T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 14
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk15-atl-at-dal",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-12-14T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 15
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk15-den-at-hou",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-12-14T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 15
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk16-atl-at-ne",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-12-21T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 16
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk16-hou-at-dal",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-12-21T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 16
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk17-den-at-dal",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-12-28T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 17
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk17-hou-at-atl",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-12-28T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 17
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk18-dal-at-hou",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2027-01-04T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 18
+    },
+    {
+      "_createdAt": "2026-10-19T21:07:38Z",
+      "_id": "game-season-1-wk18-den-at-ne",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2027-01-04T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 18
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk2-den-at-hou",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-09-14T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 2
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk2-ne-at-dal",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-09-14T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 2
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk3-atl-at-hou",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-09-21T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 3
+    },
+    {
+      "_createdAt": "2026-09-15T14:03:07Z",
+      "_id": "game-season-1-wk3-den-at-ne",
+      "_rev": "tig7DetRK5o8FYzsbI11LZ",
+      "_system": {
+        "base": {
+          "id": "game-season-1-wk3-den-at-ne",
+          "rev": "tig7DetRK5o8FYzsbI0xpb"
+        }
+      },
+      "_type": "game",
+      "_updatedAt": "2026-09-24T19:08:09Z",
+      "awayEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "awayScore": 31,
+      "featuredGame": true,
+      "gameDate": "2026-09-21T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "homeScore": 28,
+      "overtime": false,
+      "recap": "Denver survived its toughest test yet, overcoming three turnovers to escape New England with a 31–28 victory in a Week 3 shootout.\n\nThe Broncos piled up **422 yards of offense**, led by another huge performance from J.K. Dobbins. Dobbins ran for 171 yards and a touchdown as Denver completely controlled the ground game, outrushing New England 182–30.\n\nWhen Denver went to the air, the Bo Nix-to-Jaylen Waddle connection did the damage. Nix threw for 240 yards and three touchdowns, with **all three scores going to Waddle**, who finished with 128 receiving yards.\n\nNew England had plenty of firepower of its own. Drake Maye threw for 267 yards and four touchdowns, while Hunter Henry led the Patriots with 107 receiving yards and a score. With virtually no running game to lean on, Maye kept New England in it through the air until the end.\n\nThe Patriots also won the turnover battle 3–1, giving them every opportunity to steal the game despite being outgained by 125 yards. Denver's defense helped offset those mistakes with two sacks and an interception from Patrick Surtain II.\n\nIn the end, Denver's explosive offense was just enough to overcome its mistakes and hold off the Patriots, 31–28.\n\n**Player of the Game:** J.K. Dobbins — 171 rushing yards, 1 TD.\n",
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Final",
+      "week": 3
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk4-atl-at-ne",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-09-28T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 4
+    },
+    {
+      "_createdAt": "2026-09-15T15:20:11Z",
+      "_id": "game-season-1-wk4-hou-at-den",
+      "_rev": "P0xMBt77b2nIWKdlpbfQuw",
+      "_system": {
+        "base": {
+          "id": "game-season-1-wk4-hou-at-den",
+          "rev": "P0xMBt77b2nIWKdlpbceIc"
+        }
+      },
+      "_type": "game",
+      "_updatedAt": "2026-10-07T15:10:30Z",
+      "awayEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "awayScore": 34,
+      "featuredGame": false,
+      "gameDate": "2026-10-05T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "homeScore": 31,
+      "overtime": false,
+      "recap": "Houston handed Denver its first loss of the season in Week 4, escaping with a 34–31 victory in a back-and-forth game that came down to the final possessions.\n\nC.J. Stroud led a Texans offense that piled up **435 total yards**, throwing for 326 yards and a touchdown. Dalton Schultz was his biggest weapon through the air, finishing with 131 receiving yards as Houston consistently found ways to move the ball against the Denver defense.\n\nThe Broncos answered with another big performance from the Bo Nix-to-Jaylen Waddle connection. Nix threw for 220 yards and three touchdowns, with **all three scores going to Waddle**, who finished with 153 receiving yards. R.J. Harvey added 87 yards and a touchdown on the ground as Denver kept pace throughout the game.\n\nHouston's biggest advantage came through the air, outpassing Denver 326–220 and finishing with 435 total yards to Denver's 343. The Broncos actually held the edge on the ground, 123–109, but couldn't quite slow down the Texans enough to take control.\n\nNix finished with two interceptions, but the numbers are a little misleading — both came on desperation throws at the end of a half rather than costly turnovers that swung the game.\n\nIn a matchup where neither team could create much separation, Houston simply made enough plays to come away with the three-point win and hand Denver its first blemish of the season.\n\n**Player of the Game:** C.J. Stroud — 326 passing yards, 1 TD.",
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Final",
+      "week": 4
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk5-atl-at-den",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-10-05T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 5
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk5-dal-at-ne",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-10-05T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 5
+    },
+    {
+      "_createdAt": "2026-10-19T21:07:38Z",
+      "_id": "game-season-1-wk6-dal-at-atl",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-10-12T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 6
+    },
+    {
+      "_createdAt": "2026-10-19T21:07:38Z",
+      "_id": "game-season-1-wk6-ne-at-hou",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-10-12T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 6
+    },
+    {
+      "_createdAt": "2026-10-19T21:07:38Z",
+      "_id": "game-season-1-wk7-den-at-dal",
+      "_rev": "GPqPjmhHkD02bVdiKLdXvQ",
+      "_system": {
+        "base": {
+          "id": "game-season-1-wk7-den-at-dal",
+          "rev": "MkFbgx2d3FIIITtLGSVYLX"
+        }
+      },
+      "_type": "game",
+      "_updatedAt": "2026-10-20T15:27:08Z",
+      "awayEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "awayScore": 21,
+      "featuredGame": false,
+      "gameDate": "2026-10-19T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "homeScore": 35,
+      "overtime": false,
+      "recap": "## Cowboys 35, Broncos 21 — Week 7 Recap\n\nDallas continued its winning ways in Week 7, taking down Denver 35–21 in a matchup that was much closer statistically than the final score suggested.\n\nThe Cowboys leaned on a balanced offensive attack, with Dak Prescott throwing for **209 yards and four touchdowns**. George Pickens was his favorite target, hauling in 94 yards and two scores, while Javonte Williams kept the Denver defense honest with 114 rushing yards and a touchdown.\n\nDenver had plenty of success moving the football, finishing with 305 total yards compared to Dallas' 323. R.J. Harvey carried the Broncos' offense, rushing for **101 yards and all three Denver touchdowns**. Bo Nix added 204 yards through the air but couldn't find the end zone, with Troy Franklin leading the receiving corps with 74 yards.\n\nThe Broncos' defense certainly did its part to keep things competitive. Nik Bonitto was a nightmare for the Dallas offensive line, recording **three sacks and six tackles** as Denver brought Prescott down four times overall.\n\nBut turnovers ultimately told the story. Denver gave the ball away three times compared to just one Dallas turnover, and Joey Porter Jr. helped lead the Cowboys' defensive effort with eight tackles and an interception.\n\nDespite being separated by just 18 total yards, the two offenses had very different results. Denver relied entirely on Harvey to reach the end zone, while Prescott spread the damage through the air and Dallas capitalized on its opportunities.\n\nIn the end, the Cowboys proved that moving the ball is only half the battle. Dallas turned a relatively even statistical matchup into a convincing 14-point victory.\n\n**Player of the Game:** Dak Prescott — 209 passing yards, 4 TD.",
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Final",
+      "week": 7
+    },
+    {
+      "_createdAt": "2026-10-19T21:07:38Z",
+      "_id": "game-season-1-wk7-hou-at-atl",
+      "_rev": "wq7ZdIIZWerrGQRCPfl0fc",
+      "_system": {
+        "base": {
+          "id": "game-season-1-wk7-hou-at-atl",
+          "rev": "RhBTAmW32fGYsaY9h893cK"
+        }
+      },
+      "_type": "game",
+      "_updatedAt": "2026-10-27T19:27:12Z",
+      "awayEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "awayScore": 28,
+      "featuredGame": true,
+      "gameDate": "2026-10-26T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "homeScore": 21,
+      "overtime": false,
+      "recap": "## Texans 28, Falcons 21 — Week 7 Recap\n\nHouston kept its offense rolling in Week 7, overcoming a nonexistent rushing attack and a relentless Atlanta pass rush to escape with a 28–21 victory over the Falcons.\n\nC.J. Stroud once again carried the Texans through the air, throwing for **314 yards and two touchdowns** as Houston piled up 310 yards of total offense. Kayshon Boutte was his biggest weapon, hauling in 130 receiving yards and a touchdown to help keep the Texans moving despite finishing with an almost unbelievable **minus-four rushing yards** as a team.\n\nAtlanta had plenty of success through the air as well. Michael Penix Jr. threw for 205 yards and three touchdowns, with Kyle Pitts Sr. doing much of the damage. Pitts finished with 89 receiving yards and two scores, accounting for two-thirds of Atlanta's touchdowns.\n\nThe Falcons' defense certainly made Houston work for its points. Atlanta recorded **four sacks**, repeatedly getting into the Texans' backfield and completely shutting down the running game. But Stroud kept delivering through the air, and even managed to punch in a rushing touchdown of his own.\n\nNeither team committed a turnover, making this a rare matchup where both offenses protected the football despite the constant pressure. Houston ultimately outgained Atlanta 310–245, with its 314 passing yards proving to be the difference.\n\nIn the end, the Texans proved they didn't need a running game to win. **Negative rushing yards, four sacks allowed, zero turnovers, and another victory.** Just another day in the PUNT league.\n\n**Player of the Game:** C.J. Stroud — 314 passing yards, 2 passing TD, 1 rushing TD.",
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Final",
+      "week": 7
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk8-atl-at-den",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-10-26T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 8
+    },
+    {
+      "_createdAt": "2026-10-19T21:07:38Z",
+      "_id": "game-season-1-wk8-ne-at-dal",
+      "_rev": "dFX1O5zLc54OGMMQD0YN4Q",
+      "_system": {
+        "base": {
+          "id": "game-season-1-wk8-ne-at-dal",
+          "rev": "TLwFivmPXQisjCPKDDrnh2"
+        }
+      },
+      "_type": "game",
+      "_updatedAt": "2026-11-02T15:23:27Z",
+      "awayEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "awayScore": 27,
+      "featuredGame": false,
+      "gameDate": "2026-10-26T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "homeScore": 45,
+      "overtime": false,
+      "recap": "## Cowboys 45, Patriots 27 — Week 8 Recap\n\nDallas kept its high-powered offense rolling in Week 8, putting up 45 points in a convincing 45–27 victory over New England.\n\nDak Prescott led the charge, throwing for **284 yards and three touchdowns** as the Cowboys piled up 399 yards of total offense. Ryan Flournoy emerged as a key target, finishing with 76 receiving yards and a touchdown, while Javonte Williams continued his productive season with 91 rushing yards and a score.\n\nThe Cowboys showed off their offensive balance, combining 284 passing yards with 115 on the ground. Dallas consistently found ways to move the football, keeping the Patriots' defense on its heels throughout the matchup.\n\nBut Dallas didn't rely on offense alone. **Joey Porter Jr. delivered one of the game's biggest plays, intercepting a pass and taking it all the way back for a pick-six.** The defensive touchdown added to New England's troubles and gave the Cowboys another way to put points on the board.\n\nNew England managed to put 27 points on the board, but couldn't keep pace with a Dallas team that was finding the end zone on both sides of the football. With no defensive sacks recorded, the Cowboys relied on their offensive firepower and timely defensive plays rather than pressure in the backfield.\n\nIn the end, **399 yards of offense, a defensive touchdown, and 45 points** proved more than enough as Dallas continued establishing itself as one of the league's most dangerous teams.\n\n**Player of the Game:** Dak Prescott — 284 passing yards, 3 TD.",
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Final",
+      "week": 8
+    },
+    {
+      "_createdAt": "2026-10-19T21:07:38Z",
+      "_id": "game-season-1-wk9-den-at-hou",
+      "_rev": "jvtvWslsKrBRhZFIxoOstj",
+      "_system": {
+        "base": {
+          "id": "game-season-1-wk9-den-at-hou",
+          "rev": "dU3lnEZSEwb2E1w8v1Gx77"
+        }
+      },
+      "_type": "game",
+      "_updatedAt": "2026-11-04T21:24:32Z",
+      "awayEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "awayScore": 18,
+      "featuredGame": false,
+      "gameDate": "2026-11-02T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "homeScore": 41,
+      "overtime": false,
+      "recap": "## Texans 41, Broncos 18 — Week 9 Recap\n\nHouston continued its offensive dominance in Week 9, cruising past Denver 41–18 behind another monster performance from C.J. Stroud and a defense that made life miserable for Bo Nix.\n\nStroud was nearly unstoppable, throwing for **415 yards and four touchdowns** as the Texans piled up 496 yards of total offense. Marvin Harrison Jr. was his favorite weapon, hauling in 134 receiving yards and two touchdowns, while David Montgomery added 80 yards and a score on the ground.\n\nDenver had some success moving the football, particularly through the air. Nix finished with **324 passing yards and two touchdowns**, both going to Jaylen Waddle, who continued his impressive season with 138 receiving yards. But the Broncos couldn't establish much of a rushing attack, managing just 43 yards on the ground.\n\nThe biggest difference came in the turnover battle. **Denver gave the ball away five times**, with Houston's Calen Bullock leading the defensive effort with 10 tackles and two interceptions. The Texans committed two turnovers of their own, but Denver couldn't capitalize enough to keep pace with Houston's explosive offense.\n\nThe Broncos' defense did manage to generate pressure, recording four sacks, including **2.5 from Nik Bonitto**. But even with Stroud hitting the turf repeatedly, Houston's passing attack continued to produce big plays.\n\nIn the end, Houston's combination of 496 offensive yards, four touchdown passes and five forced turnovers was simply too much. Denver moved the ball well enough to compete, but costly mistakes and an inability to slow down Stroud turned the matchup into a 23-point defeat.\n\n**Player of the Game:** C.J. Stroud — 415 passing yards, 4 TD.",
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Final",
+      "week": 9
+    },
+    {
+      "_createdAt": "2026-11-11T20:38:51Z",
+      "_id": "game-season-1-wk9-ne-at-atl",
+      "_rev": "slE8cUAbYLhwSamiYMJAOH",
+      "_type": "game",
+      "_updatedAt": "2026-11-11T20:38:51Z",
+      "awayEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "featuredGame": false,
+      "gameDate": "2026-11-02T00:00:00.000Z",
+      "gameType": "Regular Season",
+      "homeEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "overtime": false,
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "status": "Scheduled",
+      "week": 9
+    }
+  ],
+  "managers": [
+    {
+      "_createdAt": "2026-08-31T21:48:40Z",
+      "_id": "3ef86558-5d22-4940-89e2-4ccdb49cf144",
+      "_rev": "f05aH1hF4TD14YXP0caFRe",
+      "_type": "manager",
+      "_updatedAt": "2026-08-31T21:48:34Z",
+      "active": true,
+      "name": "Hayden",
+      "slug": {
+        "_type": "slug",
+        "current": "hayden"
+      }
+    },
+    {
+      "_createdAt": "2026-08-31T21:47:33Z",
+      "_id": "6b867ec9-b439-4252-84b3-6cf76ee9cf49",
+      "_rev": "f05aH1hF4TD14YXP0caBUK",
+      "_type": "manager",
+      "_updatedAt": "2026-08-31T21:47:30Z",
+      "active": true,
+      "name": "Mark",
+      "slug": {
+        "_type": "slug",
+        "current": "mark"
+      }
+    },
+    {
+      "_createdAt": "2026-08-31T21:46:02Z",
+      "_id": "74c19d6f-a1cd-44e7-b465-95a3e32245f9",
+      "_rev": "h2KK84bGijwUf8l3hIqyaB",
+      "_system": {
+        "base": {
+          "id": "74c19d6f-a1cd-44e7-b465-95a3e32245f9",
+          "rev": "9Y972aK4nmc2G3NnfEvmZO"
+        }
+      },
+      "_type": "manager",
+      "_updatedAt": "2026-08-31T21:47:18Z",
+      "active": true,
+      "bio": "\"The Commish\"",
+      "name": "Justin",
+      "slug": {
+        "_type": "slug",
+        "current": "justin"
+      }
+    },
+    {
+      "_createdAt": "2026-08-31T21:48:25Z",
+      "_id": "7dfde53d-c4be-4ab7-85b9-0713960e54ee",
+      "_rev": "h2KK84bGijwUf8l3hIr3PJ",
+      "_type": "manager",
+      "_updatedAt": "2026-08-31T21:48:18Z",
+      "active": true,
+      "name": "Greg",
+      "slug": {
+        "_type": "slug",
+        "current": "greg"
+      }
+    },
+    {
+      "_createdAt": "2026-08-31T21:48:32Z",
+      "_id": "8aeaf3a6-b082-4750-8ada-ab934342ed5c",
+      "_rev": "f05aH1hF4TD14YXP0caEea",
+      "_type": "manager",
+      "_updatedAt": "2026-08-31T21:48:26Z",
+      "active": true,
+      "name": "Colin",
+      "slug": {
+        "_type": "slug",
+        "current": "colin"
+      }
+    }
+  ],
+  "playerStats": [
+    {
+      "_createdAt": "2026-10-27T19:19:24Z",
+      "_id": "00301031-4022-417f-a402-d59439ae5885",
+      "_rev": "1ILl7KQjqHfOaNFPI8XZBd",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:19:35Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "playerName": "Azeez Al-Shaair",
+      "position": "LB",
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 5
+    },
+    {
+      "_createdAt": "2026-10-27T19:18:40Z",
+      "_id": "0129cf8f-445e-4e45-937a-11e08b952b99",
+      "_rev": "RhBTAmW32fGYsaY9h8C2vT",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:18:49Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "playerName": "Calen Bullock",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 6
+    },
+    {
+      "_createdAt": "2026-10-07T14:55:26Z",
+      "_id": "0196edb8-5e58-4c16-838d-eaa14561802e",
+      "_rev": "EUu68UeorVzjHC33r5SDjx",
+      "_system": {
+        "base": {
+          "id": "0196edb8-5e58-4c16-838d-eaa14561802e",
+          "rev": "3KXf86kWrDiyyv8bHqCb7u"
+        }
+      },
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-11T20:49:44Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "longRush": 87,
+      "playerName": "RJ Harvey",
+      "position": "RB",
+      "rushAttempts": 1,
+      "rushingTouchdowns": 1,
+      "rushingYards": 87,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-04T21:11:31Z",
+      "_id": "024d0ed3-47c5-4938-a1fc-86aff82bed43",
+      "_rev": "jvtvWslsKrBRhZFIxoOCaz",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:11:57Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "longReception": 28,
+      "playerName": "Courtland Sutton",
+      "position": "WR",
+      "receivingYards": 95,
+      "receptions": 5,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-24T18:56:30Z",
+      "_id": "03e857bb-3e5f-40ab-afc5-db69fee391a9",
+      "_rev": "tig7DetRK5o8FYzsbHzkjM",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T18:56:41Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "playerName": "Riley Moss",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 5
+    },
+    {
+      "_createdAt": "2026-11-17T15:04:15Z",
+      "_id": "0454e5a2-bd91-4252-83d3-3f2a76b00fe0",
+      "_rev": "7FChZz0hoBghuiMTKMEYnf",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T15:04:27Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Quinnen Williams",
+      "position": "DT",
+      "sacks": 2,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "tackles": 5
+    },
+    {
+      "_createdAt": "2026-10-20T15:08:00Z",
+      "_id": "052e3485-2657-4105-b046-fb19e464b320",
+      "_rev": "GPqPjmhHkD02bVdiKLdDxU",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-20T15:08:28Z",
+      "game": {
+        "_ref": "game-season-1-wk7-den-at-dal",
+        "_type": "reference"
+      },
+      "playerName": "Nik Bonitto",
+      "position": "LB",
+      "sacks": 3,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 6
+    },
+    {
+      "_createdAt": "2026-09-10T13:46:17Z",
+      "_id": "0561ed3b-3fdd-4c79-803f-25eb71f0528f",
+      "_rev": "a5wixV2s13xg1G7D8tXkzJ",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T13:46:31Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "longReception": 26,
+      "playerName": "Dalton Schultz",
+      "position": "TE",
+      "receivingYards": 26,
+      "receptions": 1,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-27T19:20:34Z",
+      "_id": "0660060f-632e-4bb5-88e2-e25f623434f2",
+      "_rev": "1ILl7KQjqHfOaNFPI8XlnQ",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:21:22Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "playerName": "Logan Hall",
+      "position": "DT",
+      "sacks": 1,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 1
+    },
+    {
+      "_createdAt": "2026-11-16T16:01:19Z",
+      "_id": "0b563f3d-e1a7-4130-b1f4-384402938cb3",
+      "_rev": "XKtnoXoDGnIfubcA0rwlMp",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-16T16:01:43Z",
+      "game": {
+        "_ref": "game-season-1-wk10-atl-at-den",
+        "_type": "reference"
+      },
+      "longReception": 21,
+      "playerName": "Jaylen Waddle",
+      "position": "WR",
+      "receivingTouchdowns": 1,
+      "receivingYards": 35,
+      "receptions": 2,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-16T16:07:05Z",
+      "_id": "0c44ef91-b612-4420-9dbd-4da40a1943b8",
+      "_rev": "15BfHibxUrVRva47RE9sZf",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-16T16:07:42Z",
+      "defensiveTouchdowns": 1,
+      "game": {
+        "_ref": "game-season-1-wk10-atl-at-den",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Ja'Quan McMillian",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 3
+    },
+    {
+      "_createdAt": "2026-09-24T18:52:19Z",
+      "_id": "0c9e05e6-8773-4a8a-9da9-a38d87e25c31",
+      "_rev": "wma4zF3216lmEDgOWBY6CK",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T18:52:46Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "longReception": 26,
+      "playerName": "Romeo Doubs",
+      "position": "WR",
+      "receivingYards": 45,
+      "receptions": 4,
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-04T21:21:09Z",
+      "_id": "0cf7166c-3e7f-4814-94d8-c9ce19af92e5",
+      "_rev": "jvtvWslsKrBRhZFIxoOWrp",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:21:27Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Brandon Jones",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 3
+    },
+    {
+      "_createdAt": "2026-10-20T15:04:50Z",
+      "_id": "0d626e8d-4d03-4f05-857c-8124d78845e1",
+      "_rev": "VCSQoNjbuXIZTOFTM6DuBB",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-20T15:05:16Z",
+      "game": {
+        "_ref": "game-season-1-wk7-den-at-dal",
+        "_type": "reference"
+      },
+      "longReception": 30,
+      "playerName": "Troy Franklin",
+      "position": "WR",
+      "receivingYards": 74,
+      "receptions": 3,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-10T14:02:48Z",
+      "_id": "0e520b2e-1b06-415c-bf77-4c0f70bd97c3",
+      "_rev": "a5wixV2s13xg1G7D8tYm3J",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T14:03:16Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Rob Spillane",
+      "position": "LB",
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "tackles": 3
+    },
+    {
+      "_createdAt": "2026-11-02T15:14:09Z",
+      "_id": "11949747-6337-487f-8be8-6c4618f0593e",
+      "_rev": "Gw47WESDpt21999y2RXQkC",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-02T15:14:28Z",
+      "game": {
+        "_ref": "game-season-1-wk8-ne-at-dal",
+        "_type": "reference"
+      },
+      "longReception": 25,
+      "playerName": "Ryan Flournoy",
+      "position": "WR",
+      "receivingTouchdowns": 1,
+      "receivingYards": 76,
+      "receptions": 5,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-10T13:43:11Z",
+      "_id": "11e99016-29c8-4ac1-aa71-7d458a57abc6",
+      "_rev": "ZOI3HnG1rMz8MHonbMJFBp",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T13:43:44Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "longReception": 6,
+      "playerName": "Kayshon Boutte",
+      "position": "WR",
+      "receivingYards": 11,
+      "receptions": 2,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-04T21:09:50Z",
+      "_id": "14232bdd-8acf-4b87-8089-73307e084326",
+      "_rev": "dU3lnEZSEwb2E1w8v1H025",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:10:33Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "playerName": "David Montgomery",
+      "position": "RB",
+      "receivingTouchdowns": 1,
+      "receivingYards": 92,
+      "receptions": 4,
+      "rushAttempts": 6,
+      "rushingTouchdowns": 1,
+      "rushingYards": 80,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-10T13:54:17Z",
+      "_id": "14572d70-13c3-4eb8-94e9-8edbbd440fd5",
+      "_rev": "a5wixV2s13xg1G7D8tYJkT",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T13:55:42Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "longReception": 29,
+      "longRush": 13,
+      "playerName": "TreVeyon Henderson",
+      "position": "RB",
+      "receivingYards": 41,
+      "receptions": 3,
+      "rushAttempts": 11,
+      "rushingYards": 30,
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-24T18:55:25Z",
+      "_id": "15db5eee-f2ac-4804-8f4e-0937f9341cb4",
+      "_rev": "C14Otq6MRTm5OWJsZcXn6s",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T18:55:39Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "playerName": "Kevin Byard III",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "tackles": 7
+    },
+    {
+      "_createdAt": "2026-11-16T15:59:32Z",
+      "_id": "16408f93-adda-459f-b516-16298f9e9b13",
+      "_rev": "15BfHibxUrVRva47RE9Are",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-16T15:59:46Z",
+      "game": {
+        "_ref": "game-season-1-wk10-atl-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Drake London",
+      "position": "WR",
+      "receivingYards": 33,
+      "receptions": 4,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-08T14:17:37Z",
+      "_id": "16f47142-b054-443a-9625-e1068ee2a99b",
+      "_rev": "BoBLFEbo6y5zNwKGIpTLvh",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-08T14:18:25Z",
+      "game": {
+        "_ref": "game-season-1-wk1-atl-at-dal",
+        "_type": "reference"
+      },
+      "playerName": "Jessie Bates III",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "tackles": 7
+    },
+    {
+      "_createdAt": "2026-10-20T15:07:26Z",
+      "_id": "17b2555a-8b42-419a-b4c9-62cf2622f404",
+      "_rev": "VCSQoNjbuXIZTOFTM6E9rR",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-20T15:07:51Z",
+      "game": {
+        "_ref": "game-season-1-wk7-den-at-dal",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Joey Porter Jr",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "tackles": 8
+    },
+    {
+      "_createdAt": "2026-11-02T15:16:01Z",
+      "_id": "187cd003-1d25-471c-a8a8-e5bd4dc5b5cc",
+      "_rev": "dFX1O5zLc54OGMMQD0XgkQ",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-02T15:16:13Z",
+      "game": {
+        "_ref": "game-season-1-wk8-ne-at-dal",
+        "_type": "reference"
+      },
+      "playerName": "CeeDee Lamb",
+      "position": "WR",
+      "receivingYards": 52,
+      "receptions": 4,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-24T18:53:01Z",
+      "_id": "1a2cac16-0bd4-457f-89b9-0fa13cca61f6",
+      "_rev": "wma4zF3216lmEDgOWBY6sG",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T18:53:24Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "longReception": 51,
+      "playerName": "Hunter Henry",
+      "position": "TE",
+      "receivingTouchdowns": 1,
+      "receivingYards": 107,
+      "receptions": 4,
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-08T14:24:13Z",
+      "_id": "1a2fc166-b60f-4f10-be3a-ee34347d373a",
+      "_rev": "HjG9o9DaBxjOXOOOYbSLXu",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-08T14:24:33Z",
+      "game": {
+        "_ref": "game-season-1-wk1-atl-at-dal",
+        "_type": "reference"
+      },
+      "longReception": 22,
+      "playerName": "George Pickens",
+      "position": "WR",
+      "receivingTouchdowns": 1,
+      "receivingYards": 70,
+      "receptions": 5,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-27T19:07:19Z",
+      "_id": "1bbba259-bf93-4830-9d01-e57362039096",
+      "_rev": "RhBTAmW32fGYsaY9h89KIV",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:07:59Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "passAttempts": 17,
+      "passCompletions": 14,
+      "passingTouchdowns": 3,
+      "passingYards": 205,
+      "playerName": "Michael Penix",
+      "position": "QB",
+      "rushAttempts": 4,
+      "rushingYards": 5,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-20T15:06:53Z",
+      "_id": "1e0f8c2c-9a99-45f6-bcf0-00c016c1f328",
+      "_rev": "VCSQoNjbuXIZTOFTM6E2Rp",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-20T15:07:13Z",
+      "game": {
+        "_ref": "game-season-1-wk7-den-at-dal",
+        "_type": "reference"
+      },
+      "playerName": "Markquese Bell",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "tackles": 10
+    },
+    {
+      "_createdAt": "2026-10-20T15:10:40Z",
+      "_id": "1e4ad892-6d66-46d5-9d16-624a4613d2b3",
+      "_rev": "GPqPjmhHkD02bVdiKLdHKW",
+      "_system": {
+        "base": {
+          "id": "1e4ad892-6d66-46d5-9d16-624a4613d2b3",
+          "rev": "VCSQoNjbuXIZTOFTM6EeIV"
+        }
+      },
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-20T15:12:05Z",
+      "game": {
+        "_ref": "game-season-1-wk7-den-at-dal",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Jonah Elliss",
+      "position": "DE",
+      "sacks": 1,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 2
+    },
+    {
+      "_createdAt": "2026-11-16T16:00:42Z",
+      "_id": "2103933b-0d32-45de-a7b3-0fef33a1459d",
+      "_rev": "15BfHibxUrVRva47RE9M89",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-16T16:01:07Z",
+      "game": {
+        "_ref": "game-season-1-wk10-atl-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Kyle Pitts Sr.",
+      "position": "TE",
+      "receivingYards": 13,
+      "receptions": 1,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-07T15:01:21Z",
+      "_id": "21f8d060-3622-4d45-8ace-5b3ba497aca0",
+      "_rev": "GSx3HQwIWyBGUhAgQ9vXCT",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T15:01:46Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Nik Bonitto",
+      "position": "LB",
+      "sacks": 0.5,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 5
+    },
+    {
+      "_createdAt": "2026-11-17T14:55:56Z",
+      "_id": "220d272f-d631-4529-8577-5d196672d840",
+      "_rev": "iOJm0PCWUReyLw0oyIrjIW",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T14:56:44Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "longReception": 14,
+      "longRush": 14,
+      "playerName": "Javonte Williams",
+      "position": "RB",
+      "receivingYards": 25,
+      "receptions": 3,
+      "rushAttempts": 6,
+      "rushingTouchdowns": 1,
+      "rushingYards": 42,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-08T14:11:00Z",
+      "_id": "222b3c63-bd27-4ce8-bf02-bb482fc2b33c",
+      "_rev": "WZp9Phw8q4ebrHBJ1fHHR4",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-08T14:12:00Z",
+      "game": {
+        "_ref": "game-season-1-wk1-atl-at-dal",
+        "_type": "reference"
+      },
+      "passAttempts": 21,
+      "passCompletions": 17,
+      "passingTouchdowns": 4,
+      "passingYards": 237,
+      "playerName": "Michael Penix",
+      "position": "QB",
+      "rushAttempts": 2,
+      "rushingYards": -2,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-17T15:01:46Z",
+      "_id": "233f7474-d5d5-4edd-bb62-288229f7b1b0",
+      "_rev": "iOJm0PCWUReyLw0oyIyFYY",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T15:02:06Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Joey Porter Jr",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "tackles": 8
+    },
+    {
+      "_createdAt": "2026-09-08T14:28:48Z",
+      "_id": "257a2760-6516-48d3-aea6-51c5224be5ea",
+      "_rev": "BoBLFEbo6y5zNwKGIpVqFj",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-08T14:29:07Z",
+      "game": {
+        "_ref": "game-season-1-wk1-atl-at-dal",
+        "_type": "reference"
+      },
+      "playerName": "P.J. Locke",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "tackles": 4
+    },
+    {
+      "_createdAt": "2026-11-17T14:55:04Z",
+      "_id": "25fc44a9-cf40-4f9d-bb7d-9ba3e7280eb3",
+      "_rev": "tY2kBsnf2DRu4Y3dEys4Ib",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T14:55:39Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "longReception": 12,
+      "longRush": 73,
+      "playerName": "RJ Harvey",
+      "position": "RB",
+      "receivingYards": 42,
+      "receptions": 4,
+      "rushAttempts": 20,
+      "rushingTouchdowns": 2,
+      "rushingYards": 152,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-10T13:48:07Z",
+      "_id": "271da023-6e6e-416b-9a15-27ce1dc2fd8b",
+      "_rev": "TeXMH9BQYK3hKE2mmNauJW",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T13:49:03Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "interceptions": 2,
+      "playerName": "Henry To'oTo'o",
+      "position": "LB",
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 3
+    },
+    {
+      "_createdAt": "2026-11-16T15:56:20Z",
+      "_id": "286ec578-08c9-432f-8cc1-c32fb362f99d",
+      "_rev": "P4oPqRgDS7KBvrh1aMRdQM",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-16T15:56:43Z",
+      "game": {
+        "_ref": "game-season-1-wk10-atl-at-den",
+        "_type": "reference"
+      },
+      "interceptionsThrown": 1,
+      "passAttempts": 12,
+      "passCompletions": 10,
+      "passingTouchdowns": 1,
+      "passingYards": 91,
+      "playerName": "Bo Nix",
+      "position": "QB",
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-04T21:07:16Z",
+      "_id": "29ec37d7-9534-4242-bd08-78102f9a2729",
+      "_rev": "sJ43Z4gTQr2uriJbXrxclX",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:07:51Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "interceptionsThrown": 2,
+      "passAttempts": 31,
+      "passCompletions": 21,
+      "passingTouchdowns": 4,
+      "passingYards": 415,
+      "playerName": "C.J. Stroud",
+      "position": "QB",
+      "rushAttempts": 1,
+      "rushingTouchdowns": 1,
+      "rushingYards": 1,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-16T16:02:29Z",
+      "_id": "2a6244ac-4277-4093-98b5-764cab22e4c1",
+      "_rev": "P4oPqRgDS7KBvrh1aMYz8O",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-16T16:03:20Z",
+      "game": {
+        "_ref": "game-season-1-wk10-atl-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Patrick Surtain II",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 9
+    },
+    {
+      "_createdAt": "2026-10-27T19:16:27Z",
+      "_id": "2a99791b-1b0a-4687-802c-cd2c965ca0a4",
+      "_rev": "RhBTAmW32fGYsaY9h8BpZ6",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:16:34Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "playerName": "Nico Collins",
+      "position": "WR",
+      "receivingYards": 12,
+      "receptions": 1,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-08T14:31:43Z",
+      "_id": "2b3b39fa-a9a3-49a6-a519-cc40a4c9913c",
+      "_rev": "xVzugJpyyqqYXyBFny95u4",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-08T14:31:51Z",
+      "game": {
+        "_ref": "game-season-1-wk1-atl-at-dal",
+        "_type": "reference"
+      },
+      "playerName": "Kenny Clark",
+      "position": "DE",
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "tackles": 3
+    },
+    {
+      "_createdAt": "2026-11-16T15:59:59Z",
+      "_id": "2c48d869-2222-4eb7-b8b8-c2183a926309",
+      "_rev": "15BfHibxUrVRva47RE9GwY",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-16T16:00:25Z",
+      "game": {
+        "_ref": "game-season-1-wk10-atl-at-den",
+        "_type": "reference"
+      },
+      "longReception": 22,
+      "playerName": "Zachariah Branch",
+      "position": "WR",
+      "receivingYards": 38,
+      "receptions": 3,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-16T16:04:38Z",
+      "_id": "2cdac048-9a76-4431-90b5-0cfae5f069fb",
+      "_rev": "XKtnoXoDGnIfubcA0rx07d",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-16T16:04:52Z",
+      "game": {
+        "_ref": "game-season-1-wk10-atl-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Sydney Brown",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "tackles": 6
+    },
+    {
+      "_createdAt": "2026-09-10T13:50:43Z",
+      "_id": "2cf468ff-b2af-45cb-9941-e40adef92a97",
+      "_rev": "TeXMH9BQYK3hKE2mmNaxmC",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T13:51:08Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "playerName": "Sheldon Rankins",
+      "position": "DT",
+      "sacks": 1,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 1
+    },
+    {
+      "_createdAt": "2026-09-24T18:57:12Z",
+      "_id": "2d2a955b-c9b8-451a-9def-3d3f455fbd79",
+      "_rev": "C14Otq6MRTm5OWJsZcY0Eb",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T18:57:29Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "playerName": "Craig Woodson",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "tackles": 5
+    },
+    {
+      "_createdAt": "2026-09-24T18:53:46Z",
+      "_id": "2d7c6043-b9f6-450d-bd41-93e6656bf091",
+      "_rev": "tig7DetRK5o8FYzsbHza0B",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T18:54:05Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "longReception": 27,
+      "playerName": "Courtland Sutton",
+      "position": "WR",
+      "receivingYards": 45,
+      "receptions": 2,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-08T14:18:47Z",
+      "_id": "2e79fed3-81ba-4dff-ab0b-a520951a76bf",
+      "_rev": "BoBLFEbo6y5zNwKGIpW1eT",
+      "_system": {
+        "base": {
+          "id": "2e79fed3-81ba-4dff-ab0b-a520951a76bf",
+          "rev": "WZp9Phw8q4ebrHBJ1fbDE1"
+        }
+      },
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-08T14:33:11Z",
+      "game": {
+        "_ref": "game-season-1-wk1-atl-at-dal",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Xavier Watts",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "tackles": 5
+    },
+    {
+      "_createdAt": "2026-11-17T15:04:46Z",
+      "_id": "2f44545b-2178-499a-b277-5ae6648267c6",
+      "_rev": "iOJm0PCWUReyLw0oyIzi8a",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T15:05:02Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Jonathan Cooper",
+      "position": "LB",
+      "sacks": 1,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 2
+    },
+    {
+      "_createdAt": "2026-10-07T14:57:10Z",
+      "_id": "3026d3c4-5bfb-4214-9a26-54344d21f6b0",
+      "_rev": "3KXf86kWrDiyyv8bHqDJUE",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T14:57:50Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "longReception": 21,
+      "playerName": "Adam Trautman",
+      "position": "TE",
+      "receivingYards": 45,
+      "receptions": 3,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-04T21:22:12Z",
+      "_id": "31e9f774-dad3-4f13-9e00-bbb9eab00369",
+      "_rev": "sJ43Z4gTQr2uriJbXrye9T",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:22:34Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Kamari Lassiter",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 4
+    },
+    {
+      "_createdAt": "2026-10-07T15:00:35Z",
+      "_id": "32cb1336-a997-472f-b4e3-5d021f36b0cc",
+      "_rev": "GSx3HQwIWyBGUhAgQ9vHE5",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T15:00:45Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Evan Engram",
+      "position": "TE",
+      "receivingYards": 9,
+      "receptions": 1,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-17T14:58:39Z",
+      "_id": "333952f4-8554-464a-9bf9-df38bc9d5d99",
+      "_rev": "7FChZz0hoBghuiMTKMAXAA",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T14:59:01Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "longReception": 26,
+      "playerName": "CeeDee Lamb",
+      "position": "WR",
+      "receivingYards": 66,
+      "receptions": 4,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-17T15:01:08Z",
+      "_id": "34bc0bb7-bcd7-4b5e-b9a8-d8a28260664c",
+      "_rev": "iOJm0PCWUReyLw0oyIxyZv",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T15:01:28Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Demarvion Overshown",
+      "position": "LB",
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "tackles": 8
+    },
+    {
+      "_createdAt": "2026-11-02T15:19:00Z",
+      "_id": "354f9dd1-b281-4777-a7c2-91140e34ceb0",
+      "_rev": "Gw47WESDpt21999y2RXWuS",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-02T15:19:17Z",
+      "defensiveTouchdowns": 1,
+      "game": {
+        "_ref": "game-season-1-wk8-ne-at-dal",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Joey Porter Jr",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "tackles": 4
+    },
+    {
+      "_createdAt": "2026-11-04T21:12:50Z",
+      "_id": "37961959-f302-490a-a765-e37b80e64d42",
+      "_rev": "jvtvWslsKrBRhZFIxoOF1b",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:13:19Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "longReception": 81,
+      "playerName": "Jaylen Waddle",
+      "position": "WR",
+      "receivingTouchdowns": 2,
+      "receivingYards": 138,
+      "receptions": 4,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-27T19:09:23Z",
+      "_id": "386f6603-8931-47fa-92d8-44aaf4073351",
+      "_rev": "RhBTAmW32fGYsaY9h89hcI",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:09:56Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "playerName": "Woody Marks",
+      "position": "RB",
+      "receivingYards": 20,
+      "receptions": 1,
+      "rushAttempts": 2,
+      "rushingYards": -2,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-04T21:18:46Z",
+      "_id": "38bf74a0-484d-4e72-aad4-1d45e31c5e1f",
+      "_rev": "sJ43Z4gTQr2uriJbXryQDB",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:19:06Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "playerName": "Will Anderson Jr",
+      "position": "DE",
+      "sacks": 2,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 3
+    },
+    {
+      "_createdAt": "2026-10-07T15:05:02Z",
+      "_id": "3924c47f-b347-4877-861c-f8c8ff77aedf",
+      "_rev": "P0xMBt77b2nIWKdlpbexZ4",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T15:05:06Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Alex Singleton",
+      "position": "LB",
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 4
+    },
+    {
+      "_createdAt": "2026-11-17T15:05:47Z",
+      "_id": "39daf2bf-a3e8-4601-9f97-04b8214e1b38",
+      "_rev": "riK3nQfCmT6da7fguxJVj8",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T15:06:01Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Riley Moss",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 4
+    },
+    {
+      "_createdAt": "2026-10-27T19:22:21Z",
+      "_id": "3a832fd5-c49a-4c93-8a62-fa5ccbe3cfda",
+      "_rev": "wq7ZdIIZWerrGQRCPfkoeu",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:22:36Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "playerName": "Za'Darius Smith",
+      "position": "LB",
+      "sacks": 1,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "tackles": 1
+    },
+    {
+      "_createdAt": "2026-09-10T13:45:30Z",
+      "_id": "3b5a9538-9a51-4a14-a8d6-7a64608f9f9a",
+      "_rev": "a5wixV2s13xg1G7D8tXh61",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T13:45:56Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "playerName": "Jaylin Noel",
+      "position": "WR",
+      "receivingTouchdowns": 1,
+      "receivingYards": 3,
+      "receptions": 1,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-04T21:15:16Z",
+      "_id": "3ba652e2-41e5-42d0-82e3-46b265b49d58",
+      "_rev": "dU3lnEZSEwb2E1w8v1H4Fx",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:15:35Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "interceptions": 2,
+      "playerName": "Calen Bullock",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 10
+    },
+    {
+      "_createdAt": "2026-11-04T21:14:03Z",
+      "_id": "3d9b8286-0329-4360-a685-1df3ee925412",
+      "_rev": "dU3lnEZSEwb2E1w8v1H3Oj",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:14:28Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "longReception": 41,
+      "playerName": "Evan Engram",
+      "position": "TE",
+      "receivingYards": 68,
+      "receptions": 2,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-04T21:17:39Z",
+      "_id": "3ea238b2-06f7-456a-ad75-8f5db8d58ee7",
+      "_rev": "jvtvWslsKrBRhZFIxoONwi",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:18:02Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "playerName": "Alex Singleton",
+      "position": "LB",
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 6
+    },
+    {
+      "_createdAt": "2026-09-10T14:01:19Z",
+      "_id": "41fd10c7-cde6-4dd2-ae5b-d6b423788b2d",
+      "_rev": "a5wixV2s13xg1G7D8tYnmF",
+      "_system": {
+        "base": {
+          "id": "41fd10c7-cde6-4dd2-ae5b-d6b423788b2d",
+          "rev": "ZOI3HnG1rMz8MHonbMLVy1"
+        }
+      },
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T14:03:32Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "playerName": "Marcus Jones",
+      "position": "CB",
+      "sacks": 0.5,
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "tackles": 4
+    },
+    {
+      "_createdAt": "2026-11-16T15:57:46Z",
+      "_id": "426e75f2-66ae-4aae-8a1a-a844b880dbb4",
+      "_rev": "BBO7RaspQL2PwHmc9CNxsX",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-16T15:58:12Z",
+      "game": {
+        "_ref": "game-season-1-wk10-atl-at-den",
+        "_type": "reference"
+      },
+      "longRush": 94,
+      "playerName": "Bijan Robinson",
+      "position": "RB",
+      "receivingYards": 15,
+      "receptions": 2,
+      "rushAttempts": 10,
+      "rushingTouchdowns": 1,
+      "rushingYards": 142,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-17T15:05:17Z",
+      "_id": "43760760-23a4-47c3-98e3-ffc4546ecfcd",
+      "_rev": "riK3nQfCmT6da7fguxJQUA",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T15:05:29Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Nik Bonitto",
+      "position": "LB",
+      "sacks": 1,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 2
+    },
+    {
+      "_createdAt": "2026-11-16T16:07:56Z",
+      "_id": "440231b6-cae2-4284-8c45-579bb62c40fa",
+      "_rev": "P4oPqRgDS7KBvrh1aMa71r",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-16T16:08:12Z",
+      "game": {
+        "_ref": "game-season-1-wk10-atl-at-den",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Riley Moss",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 1
+    },
+    {
+      "_createdAt": "2026-11-16T16:05:10Z",
+      "_id": "4b99ba6e-08bc-4729-8a83-dbd716ba89b3",
+      "_rev": "P4oPqRgDS7KBvrh1aMZPAu",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-16T16:05:25Z",
+      "game": {
+        "_ref": "game-season-1-wk10-atl-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Nik Bonitto",
+      "position": "LB",
+      "sacks": 2,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 5
+    },
+    {
+      "_createdAt": "2026-10-20T15:04:20Z",
+      "_id": "4bbdf452-f1a1-4037-99e7-0d4b1e922f7e",
+      "_rev": "VCSQoNjbuXIZTOFTM6DW5R",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-20T15:04:41Z",
+      "game": {
+        "_ref": "game-season-1-wk7-den-at-dal",
+        "_type": "reference"
+      },
+      "playerName": "Jake Ferguson",
+      "position": "TE",
+      "receivingTouchdowns": 1,
+      "receivingYards": 41,
+      "receptions": 3,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-07T15:07:08Z",
+      "_id": "4ca9d786-6a6b-4200-a2ef-06832f04c496",
+      "_rev": "GSx3HQwIWyBGUhAgQ9wQz9",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T15:07:28Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Jonah Elliss",
+      "position": "LB",
+      "sacks": 0.5,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 3
+    },
+    {
+      "_createdAt": "2026-11-02T15:18:21Z",
+      "_id": "4cfec83c-3cc0-445e-86a0-65aa17233af4",
+      "_rev": "dFX1O5zLc54OGMMQD0XxaQ",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-02T15:18:37Z",
+      "game": {
+        "_ref": "game-season-1-wk8-ne-at-dal",
+        "_type": "reference"
+      },
+      "playerName": "Malik Hooker",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "tackles": 7
+    },
+    {
+      "_createdAt": "2026-09-24T19:01:34Z",
+      "_id": "4e692ad2-6d72-4642-851d-f14bebe22cd2",
+      "_rev": "C14Otq6MRTm5OWJsZcYUrI",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T19:01:47Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Marcus Jones",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "tackles": 2
+    },
+    {
+      "_createdAt": "2026-09-08T14:24:53Z",
+      "_id": "4e827358-63e7-4741-aa23-2213b52dcc3f",
+      "_rev": "xVzugJpyyqqYXyBFny8vDj",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-08T14:25:55Z",
+      "game": {
+        "_ref": "game-season-1-wk1-atl-at-dal",
+        "_type": "reference"
+      },
+      "longReception": 12,
+      "longRush": 9,
+      "playerName": "Javonte Williams",
+      "position": "RB",
+      "receivingYards": 34,
+      "receptions": 4,
+      "rushAttempts": 9,
+      "rushingTouchdowns": 1,
+      "rushingYards": 42,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-02T15:14:49Z",
+      "_id": "4f96eee0-b702-4005-a3dc-9f13e698d0d8",
+      "_rev": "TLwFivmPXQisjCPKDDs2WI",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-02T15:15:06Z",
+      "game": {
+        "_ref": "game-season-1-wk8-ne-at-dal",
+        "_type": "reference"
+      },
+      "longReception": 17,
+      "playerName": "George Pickens",
+      "position": "WR",
+      "receivingTouchdowns": 1,
+      "receivingYards": 43,
+      "receptions": 5,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-07T15:04:10Z",
+      "_id": "50550cd9-2b57-41ad-82da-728f438502ed",
+      "_rev": "3KXf86kWrDiyyv8bHqEmJq",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T15:04:41Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "playerName": "D.J. Jones",
+      "position": "DT",
+      "sacks": 1,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 4
+    },
+    {
+      "_createdAt": "2026-09-10T13:56:45Z",
+      "_id": "5221553c-ac6b-4860-a45b-2a82ee7fa788",
+      "_rev": "ZOI3HnG1rMz8MHonbMKyRh",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T13:57:08Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "longReception": 21,
+      "playerName": "Romeo Doubs",
+      "position": "WR",
+      "receivingTouchdowns": 1,
+      "receivingYards": 37,
+      "receptions": 2,
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-24T18:47:24Z",
+      "_id": "53e4e37c-4e07-4952-b4e0-841be5689b9a",
+      "_rev": "C14Otq6MRTm5OWJsZcWTcU",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T18:48:24Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "longRush": 46,
+      "playerName": "J.K. Dobbins",
+      "position": "RB",
+      "rushAttempts": 22,
+      "rushingTouchdowns": 1,
+      "rushingYards": 171,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-16T16:01:54Z",
+      "_id": "5521506d-9bae-47a7-8a6f-c1399416fc24",
+      "_rev": "P4oPqRgDS7KBvrh1aMYpY2",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-16T16:02:14Z",
+      "game": {
+        "_ref": "game-season-1-wk10-atl-at-den",
+        "_type": "reference"
+      },
+      "longReception": 20,
+      "playerName": "Courtland Sutton",
+      "position": "WR",
+      "receivingYards": 20,
+      "receptions": 1,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-16T15:51:52Z",
+      "_id": "5803ecd4-dc8e-487d-b218-e785c1ec2779",
+      "_rev": "XKtnoXoDGnIfubcA0rsylB",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-16T15:56:07Z",
+      "game": {
+        "_ref": "game-season-1-wk10-atl-at-den",
+        "_type": "reference"
+      },
+      "interceptionsThrown": 3,
+      "passAttempts": 17,
+      "passCompletions": 10,
+      "passingYards": 99,
+      "playerName": "Michael Penix",
+      "position": "QB",
+      "rushAttempts": 1,
+      "rushingYards": 7,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-17T14:59:53Z",
+      "_id": "5915316d-c370-43e0-adf1-945ffb3c09fa",
+      "_rev": "7FChZz0hoBghuiMTKMCKCC",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T15:00:10Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "longReception": 15,
+      "playerName": "Jaylen Waddle",
+      "position": "WR",
+      "receivingTouchdowns": 1,
+      "receivingYards": 34,
+      "receptions": 3,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-24T18:51:44Z",
+      "_id": "5a4c9274-652a-49aa-93b6-75555bcb22f2",
+      "_rev": "C14Otq6MRTm5OWJsZcXRxC",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T18:52:04Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "longReception": 16,
+      "playerName": "Mack Hollins",
+      "position": "WR",
+      "receivingTouchdowns": 1,
+      "receivingYards": 29,
+      "receptions": 4,
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-24T18:59:08Z",
+      "_id": "5b3e4174-c1fc-4e82-aef8-5e8b775e501c",
+      "_rev": "wma4zF3216lmEDgOWBYF0X",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T18:59:31Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "playerName": "Nik Bonitto",
+      "position": "DE",
+      "sacks": 1,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 1
+    },
+    {
+      "_createdAt": "2026-09-24T19:00:55Z",
+      "_id": "5f4bb8ca-f758-4b9b-8680-d4439ce8d793",
+      "_rev": "wma4zF3216lmEDgOWBYI2C",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T19:01:10Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Patrick Surtain II",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 1
+    },
+    {
+      "_createdAt": "2026-11-17T15:00:26Z",
+      "_id": "603a8fd1-49b0-43ca-a1fe-a93984c38651",
+      "_rev": "iOJm0PCWUReyLw0oyIxVOF",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T15:00:45Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "longReception": 15,
+      "playerName": "Evan Engram",
+      "position": "TE",
+      "receivingYards": 13,
+      "receptions": 2,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-04T21:16:27Z",
+      "_id": "60441361-9660-4536-a0b1-e13b1a573034",
+      "_rev": "dU3lnEZSEwb2E1w8v1H4hd",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:16:48Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "playerName": "Azeez Al-Shaair",
+      "position": "LB",
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 7
+    },
+    {
+      "_createdAt": "2026-11-17T15:02:22Z",
+      "_id": "61e3ddd5-3aa6-4790-aed9-061cb7ef1ff2",
+      "_rev": "ewUYTneWxKpiE7TaijqA0M",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T15:02:33Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Caleb Downs",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "tackles": 7
+    },
+    {
+      "_createdAt": "2026-09-24T18:49:48Z",
+      "_id": "653e1aa0-3c52-4768-a70c-ce075443a68d",
+      "_rev": "slE8cUAbYLhwSamiYMJzAz",
+      "_system": {
+        "base": {
+          "id": "653e1aa0-3c52-4768-a70c-ce075443a68d",
+          "rev": "C14Otq6MRTm5OWJsZcWhOh"
+        }
+      },
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-11T20:49:50Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "playerName": "RJ Harvey",
+      "position": "RB",
+      "rushAttempts": 2,
+      "rushingYards": 4,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-20T15:03:42Z",
+      "_id": "663b8a02-a883-475c-8692-4fb5123bcbc3",
+      "_rev": "VCSQoNjbuXIZTOFTM6DSS3",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-20T15:04:08Z",
+      "game": {
+        "_ref": "game-season-1-wk7-den-at-dal",
+        "_type": "reference"
+      },
+      "longReception": 50,
+      "playerName": "George Pickens",
+      "position": "WR",
+      "receivingTouchdowns": 2,
+      "receivingYards": 94,
+      "receptions": 5,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-08T14:30:27Z",
+      "_id": "66a3fea7-b45b-4f9e-be59-159acd861010",
+      "_rev": "BoBLFEbo6y5zNwKGIpVvzG",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-08T14:31:00Z",
+      "game": {
+        "_ref": "game-season-1-wk1-atl-at-dal",
+        "_type": "reference"
+      },
+      "playerName": "Caleb Downs",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "tackles": 3
+    },
+    {
+      "_createdAt": "2026-10-27T19:15:36Z",
+      "_id": "674f3481-cf96-4ccf-bc99-5c4df66872a9",
+      "_rev": "1ILl7KQjqHfOaNFPI8X9YA",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:15:46Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "playerName": "Xavier Hutchinson",
+      "position": "WR",
+      "receivingYards": 74,
+      "receptions": 3,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-27T19:20:05Z",
+      "_id": "67db83b0-855e-4d84-a701-f39b8c6c02c6",
+      "_rev": "wq7ZdIIZWerrGQRCPfkgU0",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:20:12Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "playerName": "Brandon Dorlus",
+      "position": "DT",
+      "sacks": 1,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "tackles": 1
+    },
+    {
+      "_createdAt": "2026-10-20T15:01:04Z",
+      "_id": "6839c00b-ed93-4a72-9715-7e3724a6cfcf",
+      "_rev": "TuPCVPx9L7z1JJtw4AErQl",
+      "_system": {
+        "base": {
+          "id": "6839c00b-ed93-4a72-9715-7e3724a6cfcf",
+          "rev": "VCSQoNjbuXIZTOFTM6F5jx"
+        }
+      },
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-11T20:49:37Z",
+      "game": {
+        "_ref": "game-season-1-wk7-den-at-dal",
+        "_type": "reference"
+      },
+      "longRush": 22,
+      "playerName": "RJ Harvey",
+      "position": "RB",
+      "receivingYards": 10,
+      "receptions": 4,
+      "rushAttempts": 19,
+      "rushingTouchdowns": 3,
+      "rushingYards": 101,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-24T18:50:39Z",
+      "_id": "69879eba-6e57-40c4-8bd0-dd09121fd0b0",
+      "_rev": "tig7DetRK5o8FYzsbHzFsV",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T18:51:27Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "longReception": 43,
+      "playerName": "Jaylen Waddle",
+      "position": "WR",
+      "receivingTouchdowns": 3,
+      "receivingYards": 128,
+      "receptions": 5,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-02T15:12:07Z",
+      "_id": "6a805571-8640-4ce7-a42c-6b394e8994dd",
+      "_rev": "Gw47WESDpt21999y2RXMxW",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-02T15:12:45Z",
+      "game": {
+        "_ref": "game-season-1-wk8-ne-at-dal",
+        "_type": "reference"
+      },
+      "interceptionsThrown": 1,
+      "passAttempts": 37,
+      "passCompletions": 24,
+      "passingTouchdowns": 3,
+      "passingYards": 284,
+      "playerName": "Dak Prescott",
+      "position": "QB",
+      "rushAttempts": 4,
+      "rushingTouchdowns": 1,
+      "rushingYards": 24,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-07T14:50:52Z",
+      "_id": "6adfacdf-92e0-4075-8a8c-8e49bfd9e4f6",
+      "_rev": "P0xMBt77b2nIWKdlpbcnoU",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T14:52:02Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "passAttempts": 24,
+      "passCompletions": 13,
+      "passingTouchdowns": 1,
+      "passingYards": 326,
+      "playerName": "C.J. Stroud",
+      "position": "QB",
+      "rushAttempts": 5,
+      "rushingTouchdowns": 2,
+      "rushingYards": 4,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-04T21:21:35Z",
+      "_id": "6c70ec77-4861-478f-b7a6-195202f0cf34",
+      "_rev": "sJ43Z4gTQr2uriJbXrybwo",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:21:56Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Reid Blankenship",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 2
+    },
+    {
+      "_createdAt": "2026-09-08T14:29:50Z",
+      "_id": "6e718834-54c2-47aa-a633-4769d1eae501",
+      "_rev": "WZp9Phw8q4ebrHBJ1fmdlr",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-08T14:30:09Z",
+      "game": {
+        "_ref": "game-season-1-wk1-atl-at-dal",
+        "_type": "reference"
+      },
+      "playerName": "DaRon Bland",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "tackles": 5
+    },
+    {
+      "_createdAt": "2026-10-20T15:06:02Z",
+      "_id": "6f0df870-34ec-4e77-a153-81f873a0e531",
+      "_rev": "MkFbgx2d3FIIITtLGSX7Gd",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-20T15:06:26Z",
+      "game": {
+        "_ref": "game-season-1-wk7-den-at-dal",
+        "_type": "reference"
+      },
+      "playerName": "Jaylen Waddle",
+      "position": "WR",
+      "receivingYards": 41,
+      "receptions": 2,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-07T15:03:20Z",
+      "_id": "70065ca7-1772-49fb-8eb6-44af395ee9c2",
+      "_rev": "P0xMBt77b2nIWKdlpbeqM2",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T15:03:40Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Kamari Lassiter",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 4
+    },
+    {
+      "_createdAt": "2026-11-17T14:59:20Z",
+      "_id": "70b76125-6e09-4f73-b93e-5049b425882a",
+      "_rev": "7FChZz0hoBghuiMTKMBgg7",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T14:59:39Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "longReception": 18,
+      "playerName": "Courtland Sutton",
+      "position": "WR",
+      "receivingYards": 50,
+      "receptions": 3,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-10T13:41:05Z",
+      "_id": "75952ff8-15d1-4347-a7d3-bf54846ab135",
+      "_rev": "a5wixV2s13xg1G7D8tXDdt",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T13:41:56Z",
+      "fumbles": 1,
+      "fumblesLost": 1,
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "longReception": 2,
+      "longRush": 22,
+      "playerName": "David Montgomery",
+      "position": "RB",
+      "receivingYards": 2,
+      "receptions": 1,
+      "rushAttempts": 14,
+      "rushingTouchdowns": 1,
+      "rushingYards": 83,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-20T15:09:19Z",
+      "_id": "78b8dbe9-862a-4f88-8a81-e81a8224be62",
+      "_rev": "MkFbgx2d3FIIITtLGSXNDT",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-20T15:09:40Z",
+      "game": {
+        "_ref": "game-season-1-wk7-den-at-dal",
+        "_type": "reference"
+      },
+      "playerName": "DaRon Bland",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "tackles": 5
+    },
+    {
+      "_createdAt": "2026-11-04T21:19:53Z",
+      "_id": "7918d723-ce47-4077-9e81-6a5bfc34f8d1",
+      "_rev": "dU3lnEZSEwb2E1w8v1H6wj",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:20:15Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "playerName": "Zach Allen",
+      "position": "DT",
+      "sacks": 0.5,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 2
+    },
+    {
+      "_createdAt": "2026-11-17T15:03:47Z",
+      "_id": "7ab51b62-81fa-41d9-b3ce-40f27c09f444",
+      "_rev": "7FChZz0hoBghuiMTKMEQA1",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T15:04:00Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Ja'Quan McMillian",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 5
+    },
+    {
+      "_createdAt": "2026-11-04T21:08:56Z",
+      "_id": "7bbc6c7a-8412-4941-bfc7-1d867b08512e",
+      "_rev": "dU3lnEZSEwb2E1w8v1GzP3",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:09:42Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "playerName": "RJ Harvey",
+      "position": "RB",
+      "receivingYards": 12,
+      "receptions": 6,
+      "rushAttempts": 12,
+      "rushingYards": 28,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-16T16:03:32Z",
+      "_id": "7e14d6f4-4233-4c78-9bb5-6898e9b37e22",
+      "_rev": "15BfHibxUrVRva47RE9XGS",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-16T16:04:03Z",
+      "defensiveTouchdowns": 1,
+      "game": {
+        "_ref": "game-season-1-wk10-atl-at-den",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Xavier Watts",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "tackles": 8
+    },
+    {
+      "_createdAt": "2026-10-20T15:00:13Z",
+      "_id": "7e9fb05b-4017-411c-893d-556a0ff43730",
+      "_rev": "VCSQoNjbuXIZTOFTM6CvEd",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-20T15:00:53Z",
+      "game": {
+        "_ref": "game-season-1-wk7-den-at-dal",
+        "_type": "reference"
+      },
+      "interceptionsThrown": 3,
+      "passAttempts": 29,
+      "passCompletions": 15,
+      "passingYards": 204,
+      "playerName": "Bo Nix",
+      "position": "QB",
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-24T18:30:30Z",
+      "_id": "7f727459-1c38-4583-8693-06a09e1508f6",
+      "_rev": "wma4zF3216lmEDgOWBXVix",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T18:31:16Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "interceptionsThrown": 1,
+      "passAttempts": 30,
+      "passCompletions": 20,
+      "passingTouchdowns": 4,
+      "passingYards": 267,
+      "playerName": "Drake Maye",
+      "position": "QB",
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-08T14:14:21Z",
+      "_id": "7f90b8c1-c128-4a85-8d49-bca957befa5e",
+      "_rev": "WZp9Phw8q4ebrHBJ1fRmSN",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-08T14:14:39Z",
+      "game": {
+        "_ref": "game-season-1-wk1-atl-at-dal",
+        "_type": "reference"
+      },
+      "longReception": 23,
+      "playerName": "Kyle Pitts Sr.",
+      "position": "TE",
+      "receivingTouchdowns": 1,
+      "receivingYards": 48,
+      "receptions": 4,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-27T19:11:59Z",
+      "_id": "81f611fa-e72d-4cbd-881a-8c7f5d4b376c",
+      "_rev": "1ILl7KQjqHfOaNFPI8Wejh",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:12:39Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "longReception": 35,
+      "playerName": "Kyle Pitts Sr.",
+      "position": "TE",
+      "receivingTouchdowns": 2,
+      "receivingYards": 89,
+      "receptions": 4,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-10T13:57:28Z",
+      "_id": "8373c746-8023-440b-923b-68f19e4ac3a1",
+      "_rev": "ZOI3HnG1rMz8MHonbML0tx",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T13:57:44Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "longReception": 28,
+      "playerName": "A.J. Brown",
+      "position": "WR",
+      "receivingYards": 45,
+      "receptions": 2,
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-08T14:12:30Z",
+      "_id": "840473d3-65c1-4478-87d9-d32a4aa73c46",
+      "_rev": "BoBLFEbo6y5zNwKGIpQOZJ",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-08T14:13:24Z",
+      "game": {
+        "_ref": "game-season-1-wk1-atl-at-dal",
+        "_type": "reference"
+      },
+      "longReception": 11,
+      "longRush": 24,
+      "playerName": "Bijan Robinson",
+      "position": "RB",
+      "receivingTouchdowns": 1,
+      "receivingYards": 13,
+      "receptions": 3,
+      "rushAttempts": 7,
+      "rushingYards": 36,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-02T15:17:27Z",
+      "_id": "8427f7b7-13b5-4d82-816e-66f4fcc716a8",
+      "_rev": "dFX1O5zLc54OGMMQD0Xq6Q",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-02T15:17:50Z",
+      "game": {
+        "_ref": "game-season-1-wk8-ne-at-dal",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "DeMarvion Overshown",
+      "position": "LB",
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-17T14:58:05Z",
+      "_id": "860199f0-4803-4951-91c1-b3e146dd9b9c",
+      "_rev": "tY2kBsnf2DRu4Y3dEytuCZ",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T14:58:24Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "longReception": 68,
+      "playerName": "Ryan Flournoy",
+      "position": "WR",
+      "receivingTouchdowns": 1,
+      "receivingYards": 123,
+      "receptions": 5,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-10T13:46:56Z",
+      "_id": "86a2a4c7-cb27-4fed-85d5-3ac40054e728",
+      "_rev": "ZOI3HnG1rMz8MHonbMKIVt",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T13:47:48Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "interceptions": 2,
+      "playerName": "Calen Bullock",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 5
+    },
+    {
+      "_createdAt": "2026-09-10T13:44:54Z",
+      "_id": "8710a990-7c64-4a48-b450-71433665e4b8",
+      "_rev": "a5wixV2s13xg1G7D8tXde9",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T13:45:11Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "longReception": 34,
+      "playerName": "Nico Collins",
+      "position": "WR",
+      "receivingYards": 32,
+      "receptions": 2,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-07T15:00:09Z",
+      "_id": "891960aa-2eb4-4c71-96e9-60b103f1ad91",
+      "_rev": "GSx3HQwIWyBGUhAgQ9v9Y5",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T15:00:18Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Xavier Hutchinson",
+      "position": "WR",
+      "receivingYards": 22,
+      "receptions": 2,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-10T13:50:04Z",
+      "_id": "89604ed9-ba62-4d68-8e92-0a34f93f6297",
+      "_rev": "a5wixV2s13xg1G7D8tY34l",
+      "_system": {
+        "base": {
+          "id": "89604ed9-ba62-4d68-8e92-0a34f93f6297",
+          "rev": "TeXMH9BQYK3hKE2mmNawuy"
+        }
+      },
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T13:51:15Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "playerName": "Danielle Hunter",
+      "position": "DE",
+      "sacks": 1,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 4
+    },
+    {
+      "_createdAt": "2026-10-27T19:23:43Z",
+      "_id": "91313302-ff5b-47e3-970f-038bfe8a7537",
+      "_rev": "RhBTAmW32fGYsaY9h8CYXm",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:23:51Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "playerName": "Divine Deablo",
+      "position": "LB",
+      "sacks": 1,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "tackles": 2
+    },
+    {
+      "_createdAt": "2026-10-27T19:08:24Z",
+      "_id": "91cb07e8-45bc-42e6-95d2-eea0a4d90d6b",
+      "_rev": "RhBTAmW32fGYsaY9h89SGR",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:08:52Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "longRush": 15,
+      "playerName": "Bijan Robinson",
+      "position": "RB",
+      "receivingYards": 14,
+      "receptions": 4,
+      "rushAttempts": 11,
+      "rushingYards": 35,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-10T13:56:02Z",
+      "_id": "92705476-cd90-4699-8738-564382cc003a",
+      "_rev": "a5wixV2s13xg1G7D8tYLFh",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T13:56:25Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "longReception": 28,
+      "playerName": "Hunter Henry",
+      "position": "TE",
+      "receivingTouchdowns": 1,
+      "receivingYards": 45,
+      "receptions": 2,
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-10T13:39:50Z",
+      "_id": "92acf0da-149f-4b68-9b6a-f1d0787d8d1c",
+      "_rev": "TeXMH9BQYK3hKE2mmNZyZC",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T13:40:42Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "interceptionsThrown": 3,
+      "longRush": 31,
+      "passAttempts": 25,
+      "passCompletions": 15,
+      "passingTouchdowns": 3,
+      "passingYards": 262,
+      "playerName": "C.J. Stroud",
+      "position": "QB",
+      "rushAttempts": 2,
+      "rushingTouchdowns": 1,
+      "rushingYards": 33,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-07T15:02:50Z",
+      "_id": "95f1d525-8ead-4f23-b367-cc48637007e2",
+      "_rev": "3KXf86kWrDiyyv8bHqEWcw",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T15:03:00Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Danielle Hunter",
+      "position": "DE",
+      "sacks": 1.5,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 5
+    },
+    {
+      "_createdAt": "2026-10-07T14:54:38Z",
+      "_id": "96c4c663-80d0-4416-8f96-32f2245f6fab",
+      "_rev": "P0xMBt77b2nIWKdlpbdVNC",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T14:55:04Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "longRush": 17,
+      "playerName": "Woody Marks",
+      "position": "RB",
+      "rushAttempts": 5,
+      "rushingYards": 51,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-24T18:59:44Z",
+      "_id": "98cb140e-2a98-400e-b730-faaff4414bbd",
+      "_rev": "C14Otq6MRTm5OWJsZcYDkc",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T18:59:57Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "playerName": "Zach Allen",
+      "position": "DT",
+      "sacks": 1,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 2
+    },
+    {
+      "_createdAt": "2026-10-27T19:11:11Z",
+      "_id": "9a541860-6ca7-4605-bb6b-7deaa87f3a34",
+      "_rev": "RhBTAmW32fGYsaY9h89sjk",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:11:37Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "longReception": 53,
+      "playerName": "Kayshon Boutte",
+      "position": "WR",
+      "receivingTouchdowns": 1,
+      "receivingYards": 130,
+      "receptions": 5,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-27T19:13:21Z",
+      "_id": "9b13e1c7-f2f1-4e94-89a4-8973f559b8c7",
+      "_rev": "wq7ZdIIZWerrGQRCPfkAaS",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:13:53Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "playerName": "Zachariah Branch",
+      "position": "TE",
+      "receivingYards": 35,
+      "receptions": 3,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-04T21:20:32Z",
+      "_id": "9bcfef55-eaf0-4992-ba79-0b662b4d7f7e",
+      "_rev": "sJ43Z4gTQr2uriJbXryZ5W",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:20:58Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Henry To'oTo'o",
+      "position": "LB",
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 1
+    },
+    {
+      "_createdAt": "2026-11-16T15:56:57Z",
+      "_id": "9be1261e-efb7-489c-beac-3483a2f18f92",
+      "_rev": "XKtnoXoDGnIfubcA0s13xf",
+      "_system": {
+        "base": {
+          "id": "9be1261e-efb7-489c-beac-3483a2f18f92",
+          "rev": "P4oPqRgDS7KBvrh1aMT0zC"
+        }
+      },
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-16T16:19:19Z",
+      "game": {
+        "_ref": "game-season-1-wk10-atl-at-den",
+        "_type": "reference"
+      },
+      "longRush": 68,
+      "playerName": "RJ Harvey",
+      "position": "RB",
+      "receivingYards": 27,
+      "receptions": 6,
+      "rushAttempts": 17,
+      "rushingTouchdowns": 1,
+      "rushingYards": 218,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-07T15:06:12Z",
+      "_id": "9d0b876c-a155-45c8-801c-946de8fded8b",
+      "_rev": "GSx3HQwIWyBGUhAgQ9wNhh",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T15:06:39Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Sheldon Rankins",
+      "position": "DT",
+      "sacks": 0.5,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 2
+    },
+    {
+      "_createdAt": "2026-10-20T15:02:45Z",
+      "_id": "9da2ea76-c557-4dda-ba45-d37efd94716b",
+      "_rev": "MkFbgx2d3FIIITtLGSWSzB",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-20T15:03:07Z",
+      "game": {
+        "_ref": "game-season-1-wk7-den-at-dal",
+        "_type": "reference"
+      },
+      "longReception": 22,
+      "playerName": "Evan Engram",
+      "position": "TE",
+      "receivingYards": 66,
+      "receptions": 5,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-24T18:57:48Z",
+      "_id": "9de2c2d3-40bc-4e2f-9785-a695a90a7540",
+      "_rev": "tig7DetRK5o8FYzsbHzuQe",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T18:58:00Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "playerName": "Alex Singleton",
+      "position": "LB",
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 5
+    },
+    {
+      "_createdAt": "2026-09-24T18:58:25Z",
+      "_id": "9eeaaa7f-6416-4cb5-b28a-70ec1b3451ef",
+      "_rev": "C14Otq6MRTm5OWJsZcY6J6",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T18:58:43Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Christian Eliss",
+      "position": "LB",
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "tackles": 4
+    },
+    {
+      "_createdAt": "2026-10-20T15:09:48Z",
+      "_id": "9f8d1697-4c97-4be1-8dd5-b0c536264c65",
+      "_rev": "VCSQoNjbuXIZTOFTM6EJLD",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-20T15:10:12Z",
+      "game": {
+        "_ref": "game-season-1-wk7-den-at-dal",
+        "_type": "reference"
+      },
+      "playerName": "Kenny Clark",
+      "position": "DT",
+      "sacks": 2,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "tackles": 5
+    },
+    {
+      "_createdAt": "2026-09-24T18:54:23Z",
+      "_id": "9fe2a23d-9c0e-4df9-b6a0-10a26c950b23",
+      "_rev": "tig7DetRK5o8FYzsbHzc7i",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T18:54:45Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "longReception": 20,
+      "playerName": "Evan Engram",
+      "position": "TE",
+      "receivingYards": 37,
+      "receptions": 2,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-07T15:02:07Z",
+      "_id": "a14024f4-620d-46b2-969d-909f78613fe4",
+      "_rev": "P0xMBt77b2nIWKdlpbegXe",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T15:02:31Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Azeez Al-Shaair",
+      "position": "LB",
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 5
+    },
+    {
+      "_createdAt": "2026-10-07T15:07:53Z",
+      "_id": "a2acb9ba-e69b-422c-9149-061621483b24",
+      "_rev": "GSx3HQwIWyBGUhAgQ9wUhT",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T15:08:10Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Jalen Pitre",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 2
+    },
+    {
+      "_createdAt": "2026-11-17T14:54:19Z",
+      "_id": "a36032f1-048a-4371-a61b-c309d4502854",
+      "_rev": "tY2kBsnf2DRu4Y3dEyrjxZ",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T14:54:46Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "interceptionsThrown": 1,
+      "passAttempts": 16,
+      "passCompletions": 13,
+      "passingTouchdowns": 2,
+      "passingYards": 142,
+      "playerName": "Bo Nix",
+      "position": "QB",
+      "rushAttempts": 3,
+      "rushingYards": 7,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-24T18:55:55Z",
+      "_id": "a857dd8a-6bc5-4f17-be67-65898e600782",
+      "_rev": "wma4zF3216lmEDgOWBYAZr",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T18:56:14Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "playerName": "Christian Gonzalez",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "tackles": 6
+    },
+    {
+      "_createdAt": "2026-11-04T21:16:56Z",
+      "_id": "a972f8a1-fbc6-46d5-bc2a-5dce3fa5fede",
+      "_rev": "sJ43Z4gTQr2uriJbXryLnr",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:17:27Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Patrick Surtain II",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 7
+    },
+    {
+      "_createdAt": "2026-11-17T14:57:09Z",
+      "_id": "aa30e7ef-ee93-4718-8878-913ef26728c5",
+      "_rev": "iOJm0PCWUReyLw0oyIt6Bf",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T14:57:39Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "longRush": 32,
+      "playerName": "J.K. Dobbins",
+      "position": "RB",
+      "receivingTouchdowns": 1,
+      "receivingYards": 3,
+      "receptions": 1,
+      "rushAttempts": 3,
+      "rushingYards": 39,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-10T14:04:19Z",
+      "_id": "abb5bb8f-4b71-42af-a63c-3caa9773915d",
+      "_rev": "a5wixV2s13xg1G7D8tYsCR",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T14:04:36Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "playerName": "Dre'Mont Jones",
+      "position": "DE",
+      "sacks": 1.5,
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "tackles": 4
+    },
+    {
+      "_createdAt": "2026-10-07T14:58:14Z",
+      "_id": "b102e8bf-ba17-4c23-9f46-9ab141fe554e",
+      "_rev": "P0xMBt77b2nIWKdlpbeCak",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T14:58:46Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "longReception": 63,
+      "playerName": "Kayshon Boutte",
+      "position": "WR",
+      "receivingTouchdowns": 1,
+      "receivingYards": 101,
+      "receptions": 3,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-08T14:26:16Z",
+      "_id": "b22acc90-40cd-4899-86cb-db682e28e9dd",
+      "_rev": "BoBLFEbo6y5zNwKGIpVmiM",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-08T14:27:12Z",
+      "game": {
+        "_ref": "game-season-1-wk1-atl-at-dal",
+        "_type": "reference"
+      },
+      "interceptionsThrown": 1,
+      "longRush": 15,
+      "passAttempts": 26,
+      "passCompletions": 19,
+      "passingTouchdowns": 1,
+      "passingYards": 190,
+      "playerName": "Dak Prescott",
+      "position": "QB",
+      "rushAttempts": 6,
+      "rushingTouchdowns": 1,
+      "rushingYards": 47,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-04T21:14:43Z",
+      "_id": "b2e10bd7-dd91-47a3-b660-d906b30cb50b",
+      "_rev": "sJ43Z4gTQr2uriJbXryEpi",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:15:00Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "playerName": "Tank Dell",
+      "position": "WR",
+      "receivingTouchdowns": 1,
+      "receivingYards": 21,
+      "receptions": 1,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-04T21:15:42Z",
+      "_id": "b39c5f44-4969-4477-b288-9ace94dbc7fe",
+      "_rev": "dU3lnEZSEwb2E1w8v1H4Qb",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:16:04Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "playerName": "Jalen McMillan",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 9
+    },
+    {
+      "_createdAt": "2026-11-17T14:53:23Z",
+      "_id": "b4b8ab84-1d99-437c-8e74-05755a21a70f",
+      "_rev": "iOJm0PCWUReyLw0oyImSpH",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T14:54:00Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "interceptionsThrown": 1,
+      "passAttempts": 25,
+      "passCompletions": 13,
+      "passingTouchdowns": 1,
+      "passingYards": 218,
+      "playerName": "Dak Prescott",
+      "position": "QB",
+      "rushAttempts": 3,
+      "rushingTouchdowns": 1,
+      "rushingYards": 11,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-20T15:11:21Z",
+      "_id": "b4c6cd4e-3761-4538-a79e-3097048681be",
+      "_rev": "MkFbgx2d3FIIITtLGSXZpF",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-20T15:11:52Z",
+      "game": {
+        "_ref": "game-season-1-wk7-den-at-dal",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Dee Winters",
+      "position": "LB",
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "tackles": 2
+    },
+    {
+      "_createdAt": "2026-11-04T21:19:14Z",
+      "_id": "b684747a-1ff8-4dab-b1bb-bb417e36aca1",
+      "_rev": "dU3lnEZSEwb2E1w8v1H66D",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:19:36Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "playerName": "Jonathan Cooper",
+      "position": "LB",
+      "sacks": 1,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 2
+    },
+    {
+      "_createdAt": "2026-10-27T19:17:41Z",
+      "_id": "b6f72d54-e206-40ad-a113-5133d8b39bb8",
+      "_rev": "RhBTAmW32fGYsaY9h8BwXI",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:18:04Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "playerName": "Derek Stingley Jr",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 5
+    },
+    {
+      "_createdAt": "2026-09-10T13:59:52Z",
+      "_id": "b739e490-f65e-4107-aa18-3ca94e8b244d",
+      "_rev": "ZOI3HnG1rMz8MHonbMLL6H",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T14:00:59Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "playerName": "Craig Woodson",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "tackles": 3
+    },
+    {
+      "_createdAt": "2026-09-10T13:44:07Z",
+      "_id": "b802b5a3-93b1-4c5c-bb47-f135ad2ad01e",
+      "_rev": "a5wixV2s13xg1G7D8tXaPz",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T13:44:30Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "longReception": 9,
+      "playerName": "Woody Marks",
+      "position": "RB",
+      "receivingYards": 15,
+      "receptions": 2,
+      "rushAttempts": 1,
+      "rushingYards": 4,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-07T15:05:32Z",
+      "_id": "b9849601-9fd9-493f-bf20-53e4f2969929",
+      "_rev": "GSx3HQwIWyBGUhAgQ9wCND",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T15:05:54Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Jake Hansen",
+      "position": "LB",
+      "sacks": 1,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 3
+    },
+    {
+      "_createdAt": "2026-10-07T14:56:38Z",
+      "_id": "bc352585-cf97-455e-a36b-46fcc9daa86c",
+      "_rev": "GSx3HQwIWyBGUhAgQ9uTZR",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T14:56:52Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "longReception": 82,
+      "playerName": "Jaylen Waddle",
+      "position": "WR",
+      "receivingTouchdowns": 3,
+      "receivingYards": 153,
+      "receptions": 4,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-16T16:06:08Z",
+      "_id": "c0cfadbd-6f97-4a32-b004-b244bf1c3150",
+      "_rev": "XKtnoXoDGnIfubcA0rxBOX",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-16T16:06:36Z",
+      "game": {
+        "_ref": "game-season-1-wk10-atl-at-den",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Kris Abrams-Draine",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 3
+    },
+    {
+      "_createdAt": "2026-10-20T14:59:30Z",
+      "_id": "c18262b4-06a9-4072-a4e1-36902422ae17",
+      "_rev": "VCSQoNjbuXIZTOFTM6ClpH",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-20T15:00:02Z",
+      "game": {
+        "_ref": "game-season-1-wk7-den-at-dal",
+        "_type": "reference"
+      },
+      "interceptionsThrown": 1,
+      "passAttempts": 20,
+      "passCompletions": 16,
+      "passingTouchdowns": 4,
+      "passingYards": 209,
+      "playerName": "Dak Prescott",
+      "position": "QB",
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-27T19:10:18Z",
+      "_id": "c2726080-d512-414e-92d3-774352f8b50a",
+      "_rev": "1ILl7KQjqHfOaNFPI8WMmY",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:10:41Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "playerName": "David Montgomery",
+      "position": "RB",
+      "rushAttempts": 1,
+      "rushingYards": -3,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-24T18:31:33Z",
+      "_id": "c41c7ff7-412c-4191-85ca-c1a8c1e9c437",
+      "_rev": "wma4zF3216lmEDgOWBXsGS",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T18:47:08Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "interceptionsThrown": 3,
+      "longRush": 7,
+      "passAttempts": 18,
+      "passCompletions": 11,
+      "passingTouchdowns": 3,
+      "passingYards": 240,
+      "playerName": "Bo Nix",
+      "position": "QB",
+      "rushAttempts": 1,
+      "rushingYards": 7,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-20T15:05:27Z",
+      "_id": "c675ac63-ae95-48ba-b977-526b4ae5c33b",
+      "_rev": "MkFbgx2d3FIIITtLGSX59d",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-20T15:05:51Z",
+      "game": {
+        "_ref": "game-season-1-wk7-den-at-dal",
+        "_type": "reference"
+      },
+      "playerName": "CeeDee Lamb",
+      "position": "WR",
+      "receivingTouchdowns": 1,
+      "receivingYards": 16,
+      "receptions": 2,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-07T14:52:21Z",
+      "_id": "c8cbefd8-e88f-43e0-890c-0385b80ae13b",
+      "_rev": "P0xMBt77b2nIWKdlpbcub4",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T14:52:38Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "interceptionsThrown": 2,
+      "passAttempts": 22,
+      "passCompletions": 12,
+      "passingTouchdowns": 3,
+      "passingYards": 220,
+      "playerName": "Bo Nix",
+      "position": "QB",
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-10T13:42:22Z",
+      "_id": "cb4cf454-5835-4dc3-9b18-a5d3bf4959f7",
+      "_rev": "TeXMH9BQYK3hKE2mmNaTaQ",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T13:42:51Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "longReception": 44,
+      "playerName": "Xavier Hutchinson",
+      "position": "WR",
+      "receivingTouchdowns": 2,
+      "receivingYards": 173,
+      "receptions": 6,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-10T13:53:16Z",
+      "_id": "ce648996-71c3-43f4-ab22-eaed13cf896b",
+      "_rev": "a5wixV2s13xg1G7D8tYD4R",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T13:53:53Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "interceptionsThrown": 4,
+      "passAttempts": 27,
+      "passCompletions": 10,
+      "passingTouchdowns": 2,
+      "passingYards": 179,
+      "playerName": "Drake Maye",
+      "position": "QB",
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-08T14:13:43Z",
+      "_id": "d0a71cc5-1e90-4e92-8a2b-3f231850354d",
+      "_rev": "BoBLFEbo6y5zNwKGIpRBPH",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-08T14:14:02Z",
+      "game": {
+        "_ref": "game-season-1-wk1-atl-at-dal",
+        "_type": "reference"
+      },
+      "longReception": 25,
+      "playerName": "Drake London",
+      "position": "WR",
+      "receivingTouchdowns": 1,
+      "receivingYards": 76,
+      "receptions": 6,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-04T21:08:11Z",
+      "_id": "d1e4b5cf-7bcd-471e-9110-6dc96cb249c5",
+      "_rev": "sJ43Z4gTQr2uriJbXrxi7x",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:08:44Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "interceptionsThrown": 5,
+      "passAttempts": 32,
+      "passCompletions": 18,
+      "passingTouchdowns": 2,
+      "passingYards": 324,
+      "playerName": "Bo Nix",
+      "position": "QB",
+      "rushAttempts": 2,
+      "rushingYards": 15,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-07T14:59:34Z",
+      "_id": "d5dc2e84-1e9a-4a4f-8d43-f9b99d21ba91",
+      "_rev": "GSx3HQwIWyBGUhAgQ9v4if",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T14:59:49Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "longReception": 53,
+      "playerName": "Dalton Schultz",
+      "position": "TE",
+      "receivingYards": 131,
+      "receptions": 3,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-17T15:03:09Z",
+      "_id": "d72179a3-794d-4f3a-ae43-1b5fd4eeb909",
+      "_rev": "tY2kBsnf2DRu4Y3dEyvFkL",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-17T15:03:18Z",
+      "game": {
+        "_ref": "game-season-1-wk11-dal-at-den",
+        "_type": "reference"
+      },
+      "playerName": "Malik Hooker",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "tackles": 6
+    },
+    {
+      "_createdAt": "2026-09-08T14:27:51Z",
+      "_id": "e0039b48-f033-4722-b39e-28a2d3a9a67b",
+      "_rev": "WZp9Phw8q4ebrHBJ1fmGCo",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-08T14:28:05Z",
+      "game": {
+        "_ref": "game-season-1-wk1-atl-at-dal",
+        "_type": "reference"
+      },
+      "longReception": 9,
+      "playerName": "Jake Ferguson",
+      "position": "TE",
+      "receivingYards": 14,
+      "receptions": 2,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-27T19:14:59Z",
+      "_id": "e0e9aa32-a5a8-4b3f-a29e-f55dc27b36b6",
+      "_rev": "1ILl7KQjqHfOaNFPI8X3Cg",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:15:12Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "playerName": "Dalton Shultz",
+      "position": "TE",
+      "receivingTouchdowns": 1,
+      "receivingYards": 41,
+      "receptions": 3,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-10T13:49:23Z",
+      "_id": "e1cd6ffb-6ebb-45a2-9ee1-bcf3d2a2c739",
+      "_rev": "RhBTAmW32fGYsaY9h8By73",
+      "_system": {
+        "base": {
+          "id": "e1cd6ffb-6ebb-45a2-9ee1-bcf3d2a2c739",
+          "rev": "TeXMH9BQYK3hKE2mmNavgg"
+        }
+      },
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:18:11Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "playerName": "Derek Stingley Jr",
+      "position": "CB",
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      },
+      "tackles": 4
+    },
+    {
+      "_createdAt": "2026-09-08T14:15:06Z",
+      "_id": "e1f2ba92-711a-4bdb-8362-445a32bdd303",
+      "_rev": "WZp9Phw8q4ebrHBJ1fZGXg",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-08T14:16:21Z",
+      "game": {
+        "_ref": "game-season-1-wk1-atl-at-dal",
+        "_type": "reference"
+      },
+      "longReception": 15,
+      "playerName": "Olamide Zaccheaus",
+      "position": "WR",
+      "receivingYards": 32,
+      "receptions": 3,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-02T15:13:06Z",
+      "_id": "e2d770e5-c753-43b9-be94-8a304b89c531",
+      "_rev": "TLwFivmPXQisjCPKDDrwhL",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-02T15:13:49Z",
+      "game": {
+        "_ref": "game-season-1-wk8-ne-at-dal",
+        "_type": "reference"
+      },
+      "longReception": 33,
+      "longRush": 29,
+      "playerName": "Javonte Williams",
+      "position": "RB",
+      "receivingYards": 54,
+      "receptions": 4,
+      "rushAttempts": 16,
+      "rushingTouchdowns": 1,
+      "rushingYards": 91,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-16T15:58:43Z",
+      "_id": "e49a5530-9129-4039-800b-68162daf7204",
+      "_rev": "tkR3iULYrV3Hpzn3QcjWEU",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-16T15:59:12Z",
+      "game": {
+        "_ref": "game-season-1-wk10-atl-at-den",
+        "_type": "reference"
+      },
+      "longRush": 61,
+      "playerName": "J.K. Dobbins",
+      "position": "RB",
+      "rushAttempts": 5,
+      "rushingTouchdowns": 2,
+      "rushingYards": 71,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-04T21:18:16Z",
+      "_id": "e6301d22-7068-4e95-937e-1e922fa886ba",
+      "_rev": "jvtvWslsKrBRhZFIxoOOhS",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:18:38Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "playerName": "Nik Bonitto",
+      "position": "LB",
+      "sacks": 2.5,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      },
+      "tackles": 4
+    },
+    {
+      "_createdAt": "2026-09-08T14:23:26Z",
+      "_id": "e7591f58-f66c-4ebd-8eb6-36b0c6318e33",
+      "_rev": "WZp9Phw8q4ebrHBJ1fkwnY",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-08T14:23:54Z",
+      "game": {
+        "_ref": "game-season-1-wk1-atl-at-dal",
+        "_type": "reference"
+      },
+      "longReception": 21,
+      "playerName": "CeeDee Lamb",
+      "position": "WR",
+      "receivingYards": 58,
+      "receptions": 5,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-04T21:13:33Z",
+      "_id": "e7a2fa01-8707-4828-9e62-9d45963e32bc",
+      "_rev": "dU3lnEZSEwb2E1w8v1H321",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:13:54Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "playerName": "Xavier Hutchinson",
+      "position": "WR",
+      "receivingYards": 47,
+      "receptions": 4,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-07T14:53:59Z",
+      "_id": "e92a47fa-893f-4811-9cdf-97fd42d6726a",
+      "_rev": "GSx3HQwIWyBGUhAgQ9tTX3",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T14:54:21Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "longRush": 34,
+      "playerName": "David Montgomery",
+      "position": "RB",
+      "rushAttempts": 7,
+      "rushingTouchdowns": 1,
+      "rushingYards": 54,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-20T15:08:37Z",
+      "_id": "e9ef31d8-c580-4f81-b222-9c31db896a33",
+      "_rev": "VCSQoNjbuXIZTOFTM6EEvD",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-20T15:09:00Z",
+      "game": {
+        "_ref": "game-season-1-wk7-den-at-dal",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Caleb Downs",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      },
+      "tackles": 6
+    },
+    {
+      "_createdAt": "2026-10-07T14:53:13Z",
+      "_id": "eb04c829-3390-4aa9-ac93-67976f3c9a40",
+      "_rev": "GSx3HQwIWyBGUhAgQ9tFyN",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T14:53:40Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "longRush": 7,
+      "playerName": "J.K. Dobbins",
+      "position": "RB",
+      "receivingYards": 7,
+      "receptions": 2,
+      "rushAttempts": 8,
+      "rushingYards": 36,
+      "seasonEntry": {
+        "_ref": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-10T13:58:56Z",
+      "_id": "ecfc2835-4c90-4cc4-a3df-39cd5dd4fa7e",
+      "_rev": "a5wixV2s13xg1G7D8tYoZb",
+      "_system": {
+        "base": {
+          "id": "ecfc2835-4c90-4cc4-a3df-39cd5dd4fa7e",
+          "rev": "a5wixV2s13xg1G7D8tYTOD"
+        }
+      },
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T14:03:43Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "playerName": "Christian Ellis",
+      "position": "LB",
+      "sacks": 2,
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "tackles": 8
+    },
+    {
+      "_createdAt": "2026-11-02T15:15:26Z",
+      "_id": "ed8871ea-0a22-4e48-b29d-2c99aaabe108",
+      "_rev": "TLwFivmPXQisjCPKDDs5F5",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-02T15:15:41Z",
+      "game": {
+        "_ref": "game-season-1-wk8-ne-at-dal",
+        "_type": "reference"
+      },
+      "longReception": 19,
+      "playerName": "Jake Ferguson",
+      "position": "TE",
+      "receivingTouchdowns": 1,
+      "receivingYards": 46,
+      "receptions": 4,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-08T14:16:39Z",
+      "_id": "f1c58aae-31de-41bc-926d-0260fd53a4c9",
+      "_rev": "WZp9Phw8q4ebrHBJ1fZdJX",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-08T14:17:06Z",
+      "game": {
+        "_ref": "game-season-1-wk1-atl-at-dal",
+        "_type": "reference"
+      },
+      "longReception": 71,
+      "playerName": "Zachariah Branch",
+      "position": "WR",
+      "receivingTouchdowns": 1,
+      "receivingYards": 83,
+      "receptions": 2,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-10T13:58:07Z",
+      "_id": "f430c0cb-2b7a-494f-a08b-e0f00769c65f",
+      "_rev": "a5wixV2s13xg1G7D8tYQA3",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-10T13:58:36Z",
+      "game": {
+        "_ref": "game-season-1-wk1-hou-at-ne",
+        "_type": "reference"
+      },
+      "playerName": "Kevin Byard III",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      },
+      "tackles": 4
+    },
+    {
+      "_createdAt": "2026-09-08T14:21:51Z",
+      "_id": "f5e7c3b9-17f6-46b4-94e5-b4a17d9cf28e",
+      "_rev": "xVzugJpyyqqYXyBFny8GXz",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-08T14:22:12Z",
+      "game": {
+        "_ref": "game-season-1-wk1-atl-at-dal",
+        "_type": "reference"
+      },
+      "playerName": "Azeez Ojulari",
+      "position": "LB",
+      "sacks": 1,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "tackles": 2
+    },
+    {
+      "_createdAt": "2026-09-24T18:48:37Z",
+      "_id": "f61e7807-64f9-4b7d-b747-7b39a1298d23",
+      "_rev": "C14Otq6MRTm5OWJsZcWdbt",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T18:49:31Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "longReception": 24,
+      "longRush": 23,
+      "playerName": "Treveyon Henderson",
+      "position": "RB",
+      "receivingTouchdowns": 2,
+      "receivingYards": 80,
+      "receptions": 7,
+      "rushAttempts": 6,
+      "rushingYards": 30,
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-07T14:56:07Z",
+      "_id": "f749c731-f98f-4c55-b6af-1bd0dbfd8e86",
+      "_rev": "P0xMBt77b2nIWKdlpbdrlu",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-07T14:56:20Z",
+      "game": {
+        "_ref": "game-season-1-wk4-hou-at-den",
+        "_type": "reference"
+      },
+      "longReception": 25,
+      "playerName": "Nico Collins",
+      "position": "WR",
+      "receivingYards": 72,
+      "receptions": 5,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-20T15:01:56Z",
+      "_id": "f84bc9de-2f77-4f8c-a392-781c08333c66",
+      "_rev": "VCSQoNjbuXIZTOFTM6DLK7",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-20T15:02:36Z",
+      "game": {
+        "_ref": "game-season-1-wk7-den-at-dal",
+        "_type": "reference"
+      },
+      "longRush": 43,
+      "playerName": "Javonte Williams",
+      "position": "RB",
+      "receivingYards": 39,
+      "receptions": 4,
+      "rushAttempts": 13,
+      "rushingTouchdowns": 1,
+      "rushingYards": 114,
+      "seasonEntry": {
+        "_ref": "77acb754-fdd7-4374-a01d-125c02871260",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-27T19:14:15Z",
+      "_id": "fa157285-dcdd-43a6-b183-313dffc8cf3c",
+      "_rev": "1ILl7KQjqHfOaNFPI8Wuw7",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:14:34Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "longReception": 46,
+      "playerName": "Drake London",
+      "position": "WR",
+      "receivingTouchdowns": 1,
+      "receivingYards": 67,
+      "receptions": 3,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-04T21:10:52Z",
+      "_id": "fb137370-3fe2-4bcf-aab6-c9a7c967e4fb",
+      "_rev": "sJ43Z4gTQr2uriJbXrxsfi",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:11:22Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "longReception": 43,
+      "playerName": "Marvin Harrison Jr",
+      "position": "WR",
+      "receivingTouchdowns": 2,
+      "receivingYards": 134,
+      "receptions": 7,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-09-24T19:00:22Z",
+      "_id": "fb472a6c-6e79-433d-8a7d-36f50a26347a",
+      "_rev": "tig7DetRK5o8FYzsbI0Cfp",
+      "_type": "playerStats",
+      "_updatedAt": "2026-09-24T19:00:34Z",
+      "game": {
+        "_ref": "game-season-1-wk3-den-at-ne",
+        "_type": "reference"
+      },
+      "interceptions": 1,
+      "playerName": "Jaylen Reed",
+      "position": "S",
+      "seasonEntry": {
+        "_ref": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-11-04T21:12:07Z",
+      "_id": "fc038658-dafb-42a0-87b4-20be69d7bb88",
+      "_rev": "sJ43Z4gTQr2uriJbXrxxG7",
+      "_type": "playerStats",
+      "_updatedAt": "2026-11-04T21:12:35Z",
+      "game": {
+        "_ref": "game-season-1-wk9-den-at-hou",
+        "_type": "reference"
+      },
+      "longReception": 44,
+      "playerName": "Dalton Schultz",
+      "position": "TE",
+      "receivingYards": 80,
+      "receptions": 4,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-10-27T19:24:26Z",
+      "_id": "fe26d85e-b277-411b-8f87-ed5ec6747e33",
+      "_rev": "RhBTAmW32fGYsaY9h8CaHp",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:24:40Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "playerName": "Gervon Dexter Sr",
+      "position": "DT",
+      "sacks": 1,
+      "seasonEntry": {
+        "_ref": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+        "_type": "reference"
+      },
+      "tackles": 1
+    },
+    {
+      "_createdAt": "2026-10-27T19:06:24Z",
+      "_id": "ffed9b4b-9fd3-4bbf-a4f8-76d0f82c61d3",
+      "_rev": "wq7ZdIIZWerrGQRCPfjaVC",
+      "_type": "playerStats",
+      "_updatedAt": "2026-10-27T19:06:55Z",
+      "game": {
+        "_ref": "game-season-1-wk7-hou-at-atl",
+        "_type": "reference"
+      },
+      "passAttempts": 29,
+      "passCompletions": 15,
+      "passingTouchdowns": 2,
+      "passingYards": 314,
+      "playerName": "C.J. Stroud",
+      "position": "QB",
+      "rushAttempts": 1,
+      "rushingTouchdowns": 1,
+      "rushingYards": 1,
+      "seasonEntry": {
+        "_ref": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+        "_type": "reference"
+      }
+    }
+  ],
+  "season": [
+    {
+      "_createdAt": "2026-08-31T21:39:34Z",
+      "_id": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+      "_rev": "P4oPqRgDS7KBvrh1aMhUsx",
+      "_system": {
+        "base": {
+          "id": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+          "rev": "EUu68UeorVzjHC33r5X3uX"
+        }
+      },
+      "_type": "season",
+      "_updatedAt": "2026-11-16T16:22:56Z",
+      "currentWeek": 11,
+      "endDate": "2027-01-31",
+      "maddenVersion": "2027",
+      "name": "Season 1",
+      "public": true,
+      "regularSeasonWeeks": 18,
+      "slug": {
+        "_type": "slug",
+        "current": "season-1"
+      },
+      "startDate": "2026-09-07",
+      "status": "Active"
+    }
+  ],
+  "seasonEntries": [
+    {
+      "_createdAt": "2026-08-31T22:04:20Z",
+      "_id": "10b66ed8-d08f-47d7-9fc3-f598ebf061a5",
+      "_rev": "h2KK84bGijwUf8l3hIsCF4",
+      "_type": "seasonEntry",
+      "_updatedAt": "2026-08-31T22:04:22Z",
+      "activeEntry": true,
+      "manager": {
+        "_ref": "6b867ec9-b439-4252-84b3-6cf76ee9cf49",
+        "_type": "reference"
+      },
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "team": {
+        "_ref": "e67905d3-8c8e-4aa0-8ebf-ef30e32eb0be",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-08-31T22:04:53Z",
+      "_id": "4585b230-7f22-47af-84d1-c0d4bf8628dc",
+      "_rev": "9Y972aK4nmc2G3NnfEw4RY",
+      "_type": "seasonEntry",
+      "_updatedAt": "2026-08-31T22:04:50Z",
+      "activeEntry": true,
+      "manager": {
+        "_ref": "7dfde53d-c4be-4ab7-85b9-0713960e54ee",
+        "_type": "reference"
+      },
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "team": {
+        "_ref": "a94678ea-d8ac-4937-be14-2e17cc63ccd1",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-08-31T22:04:37Z",
+      "_id": "50e807e2-50ce-408e-81ab-c3a32e01e34d",
+      "_rev": "9Y972aK4nmc2G3NnfEw4LA",
+      "_type": "seasonEntry",
+      "_updatedAt": "2026-08-31T22:04:39Z",
+      "activeEntry": true,
+      "manager": {
+        "_ref": "74c19d6f-a1cd-44e7-b465-95a3e32245f9",
+        "_type": "reference"
+      },
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "team": {
+        "_ref": "9ee7127f-185c-499d-903e-120cb1e80add",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-08-31T22:05:04Z",
+      "_id": "77acb754-fdd7-4374-a01d-125c02871260",
+      "_rev": "9Y972aK4nmc2G3NnfEw4hW",
+      "_type": "seasonEntry",
+      "_updatedAt": "2026-08-31T22:05:02Z",
+      "activeEntry": true,
+      "manager": {
+        "_ref": "8aeaf3a6-b082-4750-8ada-ab934342ed5c",
+        "_type": "reference"
+      },
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "team": {
+        "_ref": "2bee13b2-7a30-4233-a504-d5516b4b735a",
+        "_type": "reference"
+      }
+    },
+    {
+      "_createdAt": "2026-08-31T22:04:05Z",
+      "_id": "92b1e5b5-d790-4b62-b582-c45f0c9ff2f8",
+      "_rev": "f05aH1hF4TD14YXP0cbBdm",
+      "_type": "seasonEntry",
+      "_updatedAt": "2026-08-31T22:04:06Z",
+      "activeEntry": true,
+      "manager": {
+        "_ref": "3ef86558-5d22-4940-89e2-4ccdb49cf144",
+        "_type": "reference"
+      },
+      "season": {
+        "_ref": "ca15cdbd-c7e2-4831-b17f-d58bdd051465",
+        "_type": "reference"
+      },
+      "team": {
+        "_ref": "eecc8bb1-3c17-4142-8a7d-1f833fa8c141",
+        "_type": "reference"
+      }
+    }
+  ],
+  "teams": [
+    {
+      "_createdAt": "2026-08-31T22:01:33Z",
+      "_id": "1f78803c-6a3d-4e65-8c5c-7db822d78b93",
+      "_rev": "h2KK84bGijwUf8l3hIs4mm",
+      "_type": "team",
+      "_updatedAt": "2026-08-31T22:01:54Z",
+      "abbreviation": "SF",
+      "active": true,
+      "city": "San Francisco",
+      "conference": "NFC",
+      "logo": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-40b89a873e54a058931ba044cf161cd6cd4b5e6d-1192x824-jpg",
+          "_type": "reference"
+        }
+      },
+      "primaryColor": "#AA0000",
+      "secondaryColor": "#B3995D",
+      "slug": {
+        "_type": "slug",
+        "current": "49ers"
+      },
+      "teamName": "49ers"
+    },
+    {
+      "_createdAt": "2026-08-31T22:02:11Z",
+      "_id": "2bee13b2-7a30-4233-a504-d5516b4b735a",
+      "_rev": "f05aH1hF4TD14YXP0cb7G2",
+      "_type": "team",
+      "_updatedAt": "2026-08-31T22:02:29Z",
+      "abbreviation": "DAL",
+      "active": true,
+      "city": "Dallas",
+      "conference": "NFC",
+      "logo": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-9eef3a18a062db3b2df3dbe1e26b0df4bdc48669-500x500-jpg",
+          "_type": "reference"
+        }
+      },
+      "primaryColor": "#003594",
+      "secondaryColor": "#869397",
+      "slug": {
+        "_type": "slug",
+        "current": "cowboys"
+      },
+      "teamName": "Cowboys"
+    },
+    {
+      "_createdAt": "2026-08-31T21:58:33Z",
+      "_id": "63b87397-5e7b-499e-ac7f-81e243434bf8",
+      "_rev": "9Y972aK4nmc2G3NnfEvzo8",
+      "_type": "team",
+      "_updatedAt": "2026-08-31T22:00:36Z",
+      "abbreviation": "DET",
+      "active": true,
+      "city": "Detroit",
+      "conference": "NFC",
+      "logo": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-89d553d7f33b4ed2b138cb9f622269c2305b85fb-1254x1254-png",
+          "_type": "reference"
+        }
+      },
+      "primaryColor": "#0076B6",
+      "secondaryColor": "#B0B7BC",
+      "slug": {
+        "_type": "slug",
+        "current": "lions"
+      },
+      "teamName": "Lions"
+    },
+    {
+      "_createdAt": "2026-08-31T21:57:42Z",
+      "_id": "68507d8d-bc2f-4f6a-9a52-648f48dd5710",
+      "_rev": "9Y972aK4nmc2G3NnfEvyWI",
+      "_type": "team",
+      "_updatedAt": "2026-08-31T21:58:13Z",
+      "abbreviation": "PHI",
+      "active": true,
+      "city": "Philadelphia",
+      "conference": "NFC",
+      "logo": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-b397cc9fa19855ad7e11c508c0d1cbf3a6b88057-1920x1321-jpg",
+          "_type": "reference"
+        }
+      },
+      "primaryColor": "#004C54",
+      "secondaryColor": "#A5ACAF",
+      "slug": {
+        "_type": "slug",
+        "current": "eagles"
+      },
+      "teamName": "Eagles"
+    },
+    {
+      "_createdAt": "2026-08-31T21:53:56Z",
+      "_id": "75a000f9-eb5e-4b45-97e6-f6cda7870cb9",
+      "_rev": "h2KK84bGijwUf8l3hIrQnd",
+      "_type": "team",
+      "_updatedAt": "2026-08-31T21:54:17Z",
+      "abbreviation": "KC",
+      "active": true,
+      "city": "Kansas City",
+      "conference": "AFC",
+      "logo": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-af37a07d5d6b1141bebd87bf324cae1067fbcd15-840x495-jpg",
+          "_type": "reference"
+        }
+      },
+      "primaryColor": "#E31837",
+      "secondaryColor": "#FFB81C",
+      "slug": {
+        "_type": "slug",
+        "current": "chiefs"
+      },
+      "teamName": "Chiefs"
+    },
+    {
+      "_createdAt": "2026-08-31T21:57:00Z",
+      "_id": "7ec5b938-6728-4468-a02c-bd9f0f78866e",
+      "_rev": "9Y972aK4nmc2G3NnfEvxg8",
+      "_type": "team",
+      "_updatedAt": "2026-08-31T21:57:22Z",
+      "abbreviation": "LAR",
+      "active": true,
+      "city": "Los Angeles",
+      "conference": "NFC",
+      "logo": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-4adc5a0762591aa5b1a300a0960a9f33b3aae511-905x655-jpg",
+          "_type": "reference"
+        }
+      },
+      "primaryColor": "#003594",
+      "secondaryColor": "#FFA300",
+      "slug": {
+        "_type": "slug",
+        "current": "rams"
+      },
+      "teamName": "Rams"
+    },
+    {
+      "_createdAt": "2026-08-31T21:55:25Z",
+      "_id": "9ee7127f-185c-499d-903e-120cb1e80add",
+      "_rev": "h2KK84bGijwUf8l3hIrat5",
+      "_type": "team",
+      "_updatedAt": "2026-08-31T21:56:01Z",
+      "abbreviation": "DEN",
+      "active": true,
+      "city": "Denver",
+      "conference": "AFC",
+      "logo": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-79ad5c2ebf2023e083dd7083a80c8eb73d4b5f09-1479x860-jpg",
+          "_type": "reference"
+        }
+      },
+      "primaryColor": "#FB4F14",
+      "secondaryColor": "#002244",
+      "slug": {
+        "_type": "slug",
+        "current": "broncos"
+      },
+      "teamName": "Broncos"
+    },
+    {
+      "_createdAt": "2026-08-31T22:00:53Z",
+      "_id": "a94678ea-d8ac-4937-be14-2e17cc63ccd1",
+      "_rev": "f05aH1hF4TD14YXP0cayfs",
+      "_type": "team",
+      "_updatedAt": "2026-08-31T22:01:17Z",
+      "abbreviation": "ATL",
+      "active": true,
+      "city": "Atlanta",
+      "conference": "NFC",
+      "logo": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-a4f308a44018a2b8f520a4e6c1efa7d363a08887-1024x972-jpg",
+          "_type": "reference"
+        }
+      },
+      "primaryColor": "#000000",
+      "secondaryColor": "#A71930",
+      "slug": {
+        "_type": "slug",
+        "current": "falcons"
+      },
+      "teamName": "Falcons"
+    },
+    {
+      "_createdAt": "2026-08-31T21:53:07Z",
+      "_id": "b277fb6a-f646-4a15-b470-81273ab57a5e",
+      "_rev": "9Y972aK4nmc2G3NnfEvtg6",
+      "_type": "team",
+      "_updatedAt": "2026-08-31T21:53:37Z",
+      "abbreviation": "BUF",
+      "active": true,
+      "city": "Buffalo",
+      "conference": "AFC",
+      "logo": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-e061455fbd5a94ab190f628dee3eb6d707cf52f1-800x600-jpg",
+          "_type": "reference"
+        }
+      },
+      "primaryColor": "#00338D",
+      "secondaryColor": "#C60C30",
+      "slug": {
+        "_type": "slug",
+        "current": "bills"
+      },
+      "teamName": "Bills"
+    },
+    {
+      "_createdAt": "2026-08-31T21:54:34Z",
+      "_id": "e67905d3-8c8e-4aa0-8ebf-ef30e32eb0be",
+      "_rev": "f05aH1hF4TD14YXP0cadus",
+      "_type": "team",
+      "_updatedAt": "2026-08-31T21:55:05Z",
+      "abbreviation": "NE",
+      "active": true,
+      "city": "New England",
+      "conference": "AFC",
+      "logo": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-7617a4e993da607673931f50af5779cc2301546d-840x859-jpg",
+          "_type": "reference"
+        }
+      },
+      "primaryColor": "#002244",
+      "secondaryColor": "#B0B7BC",
+      "slug": {
+        "_type": "slug",
+        "current": "patriots"
+      },
+      "teamName": "Patriots"
+    },
+    {
+      "_createdAt": "2026-08-31T21:56:19Z",
+      "_id": "eecc8bb1-3c17-4142-8a7d-1f833fa8c141",
+      "_rev": "h2KK84bGijwUf8l3hIrf3Q",
+      "_type": "team",
+      "_updatedAt": "2026-08-31T21:56:43Z",
+      "abbreviation": "HOU",
+      "active": true,
+      "city": "Houston",
+      "conference": "AFC",
+      "logo": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-578da07637cc63afaca0e04e9fd217a438b8d5b2-500x500-jpg",
+          "_type": "reference"
+        }
+      },
+      "primaryColor": "#03202F",
+      "secondaryColor": "#A71930",
+      "slug": {
+        "_type": "slug",
+        "current": "texans"
+      },
+      "teamName": "Texans"
+    },
+    {
+      "_createdAt": "2026-08-31T21:49:14Z",
+      "_id": "f4233182-34da-4782-8e2c-ce0fee130cd9",
+      "_rev": "9Y972aK4nmc2G3NnfEvsos",
+      "_type": "team",
+      "_updatedAt": "2026-08-31T21:52:47Z",
+      "abbreviation": "BAL",
+      "active": true,
+      "city": "Baltimore",
+      "conference": "AFC",
+      "logo": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-c81b0d51140a302633f386802dbee016fcc9c3e7-840x859-jpg",
+          "_type": "reference"
+        }
+      },
+      "primaryColor": "#241773",
+      "secondaryColor": "#9E7C0C",
+      "slug": {
+        "_type": "slug",
+        "current": "ravens"
+      },
+      "teamName": "Ravens"
+    }
+  ]
+}

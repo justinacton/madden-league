@@ -17,6 +17,7 @@ import {
   computeStreak,
   computeTeamLeaderboard,
   computeWinPercentage,
+  excludeInactiveEntries,
   filterFinalPlayoffGames,
   filterFinalRegularSeasonGames,
   safeDivide,
@@ -113,6 +114,38 @@ describe('game filtering', () => {
   it('isolates playoff/championship games separately', () => {
     const filtered = filterFinalPlayoffGames(allGames);
     expect(filtered.map((g) => g.id)).toEqual(['g6']);
+  });
+});
+
+describe('excludeInactiveEntries — a team leaving mid-season', () => {
+  const quitter: SeasonEntry = { id: 'eQ', seasonId: 's1', managerId: 'm2', teamId: 'teamB', activeEntry: false };
+  const vsQuitter: Game = { ...g1, id: 'gQ', week: 4, awaySeasonEntryId: 'eQ', homeScore: 3, awayScore: 50 };
+  const stat = (id: string, gameId: string, seasonEntryId: string): PlayerStats => ({
+    id, gameId, seasonId: 's1', week: 1, seasonEntryId, teamId: 'teamA', managerId: 'm1', playerName: 'P', position: 'QB', passingYards: 100,
+  });
+  const data = {
+    seasonEntries: [e1, e2, quitter],
+    games: [g1, vsQuitter],
+    playerStats: [stat('keep', 'g1', 'e1'), stat('activeSideOfArchived', 'gQ', 'e1'), stat('quitterSide', 'gQ', 'eQ')],
+  };
+
+  it('drops the inactive entry, its games, and every stat line from those games', () => {
+    const scoped = excludeInactiveEntries(data);
+    expect(scoped.seasonEntries.map((e) => e.id)).toEqual(['e1', 'e2']);
+    expect(scoped.games.map((g) => g.id)).toEqual(['g1']);
+    expect(scoped.playerStats.map((s) => s.id)).toEqual(['keep']);
+  });
+
+  it('keeps archived results out of standings', () => {
+    const standings = computeStandings('s1', { ...excludeInactiveEntries(data), teams, managers });
+    const teamA = standings.find((s) => s.seasonEntryId === 'e1');
+    expect(teamA?.wins).toBe(1);
+    expect(teamA?.losses).toBe(0);
+  });
+
+  it('returns the dataset unchanged when every entry is active', () => {
+    const allActive = { seasonEntries: [e1, e2], games: [g1], playerStats: [] };
+    expect(excludeInactiveEntries(allActive)).toBe(allActive);
   });
 });
 

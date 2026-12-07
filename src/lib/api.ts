@@ -31,6 +31,7 @@ import {
   computeRushingLeaderboard,
   computeStandings,
   computeTeamLeaderboard,
+  excludeInactiveEntries,
   filterFinalRegularSeasonGames,
   findNumberOneDefense,
   findNumberOneOffense,
@@ -48,6 +49,8 @@ const STALE_TTL_SECONDS = 6 * 60 * 60;
 
 export interface DataOptions {
   bypassCache?: boolean;
+  /** Keep inactive season entries and their archived games/stats (only the game detail page wants these). */
+  includeInactive?: boolean;
 }
 
 export class LeagueDataUnavailableError extends Error {}
@@ -56,8 +59,9 @@ export async function getLeagueDataset(
   env: Env,
   opts: DataOptions = {}
 ): Promise<{ data: LeagueDataset; stale: boolean }> {
+  const scope = (data: LeagueDataset) => (opts.includeInactive ? data : excludeInactiveEntries(data));
   if (isMockMode(env)) {
-    return { data: mockData, stale: false };
+    return { data: scope(mockData), stale: false };
   }
 
   try {
@@ -66,7 +70,7 @@ export async function getLeagueDataset(
       { ttlSeconds: CACHE_TTL_SECONDS, staleTtlSeconds: STALE_TTL_SECONDS, bypass: opts.bypassCache },
       () => fetchLeagueDatasetFromSanity(env)
     );
-    return { data: result.data, stale: result.stale };
+    return { data: scope(result.data), stale: result.stale };
   } catch (error) {
     throw new LeagueDataUnavailableError(
       error instanceof Error ? error.message : 'League data is temporarily unavailable.'
@@ -187,7 +191,8 @@ function computeTeamGameTotals(rows: PlayerStats[]): TeamGameTotals {
 }
 
 export async function getGameDetail(env: Env, gameId: string, opts?: DataOptions): Promise<GameDetail | null> {
-  const { data } = await getLeagueDataset(env, opts);
+  // Archived games (involving a team that left) stay reachable by direct link.
+  const { data } = await getLeagueDataset(env, { ...opts, includeInactive: true });
   const game = data.games.find((g) => g.id === gameId);
   if (!game) return null;
   const summary = toGameSummary(game, data);
